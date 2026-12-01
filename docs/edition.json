@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-30",
-  "start_date": "2026-11-29",
-  "end_date": "2026-11-30",
+  "date": "2026-12-01",
+  "start_date": "2026-11-30",
+  "end_date": "2026-12-01",
   "source_count": 8,
-  "count": 80,
+  "count": 142,
   "per_source": {
-    "Flipboard": 23,
-    "TechNice": 3,
-    "INSIDE": 1,
-    "TechNews": 38,
-    "BNext": 3,
-    "TechOrange": 2,
-    "Meet": 1,
-    "Cool3c": 9
+    "Flipboard": 30,
+    "TechNice": 18,
+    "INSIDE": 8,
+    "TechNews": 40,
+    "BNext": 23,
+    "TechOrange": 9,
+    "Meet": 4,
+    "Cool3c": 10
   },
   "warnings": 4
 }
