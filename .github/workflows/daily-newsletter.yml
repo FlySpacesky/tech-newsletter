@@ -27,6 +27,7 @@ concurrency:
 
 jobs:
   publish-and-broadcast:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     # 08:17 的備援最多會等待約 74 分鐘，再加上產生、發布與送信時間。
     timeout-minutes: 120
@@ -35,9 +36,12 @@ jobs:
       SITE_URL: https://flyspacesky.github.io/tech-newsletter/
 
     steps:
-      - name: Checkout repository
+      # Dispatch events can carry an older SHA while waiting for concurrency.
+      # Read the current outbox and receipt from main when the job starts.
+      - name: Checkout latest main
         uses: actions/checkout@v4
         with:
+          ref: refs/heads/main
           fetch-depth: 0
 
       - name: Setup Python
