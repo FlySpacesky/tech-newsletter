@@ -1,6 +1,991 @@
 {
-  "updated": "2026-12-29T01:31:06.584093+00:00",
+  "updated": "2026-12-30T01:31:16.901447+00:00",
   "items": [
+    {
+      "title": "莫德納專利官司勝訴、漲幅冠標普 500 今年飆 751%",
+      "link": "https://finance.technews.tw/2026/12/30/moderna-wins-u-s-appeal-avoids-1-3-billion-payment-in-arbutus-patent-settlement/",
+      "summary": "美國 mRNA 療法及疫苗生技業者莫德納（Moderna Inc.）繼個人化癌症疫苗臨床試驗傳出捷報後，新冠疫 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T01:30:05+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2020/03/30112538/ENmu0gzVUAMTZYm-300x163.jpg"
+    },
+    {
+      "title": "Bria、CX-5 撞測五顆星，Volvo 回應錯失五星關鍵",
+      "link": "https://technews.tw/2026/12/30/foxtron-bria-tncap-5star-volvo-xc40-respond/",
+      "summary": "交通部公布最新撞擊測試結果，自費參加測試的 Foxtron Bria 不負期待摘下五星評等，向來以安全著稱的 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T01:23:56+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/30091748/Foxtron-Bria-TNCAP-300x182.png"
+    },
+    {
+      "title": "三星成立 1.4 奈米 One Team 團隊，全力衝刺 2029 年量產追趕台積電",
+      "link": "https://technews.tw/2026/12/30/samsung-establishes-1-4nm-one-team/",
+      "summary": "韓國媒體近期報導指出，三星電子近期正式成立 1.4 奈米（SF1.4）「One Team」專案團隊，整合半導體 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T01:15:23+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2023/10/31105108/SAMSUNG-300x168.jpg"
+    },
+    {
+      "title": "2026 半導體股走勢如雲霄飛車，創網路泡沫破裂以來最動盪一年",
+      "link": "https://finance.technews.tw/2026/12/30/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust/?utm_source=flipboard&utm_content=other",
+      "summary": "根據全球資本市場研究機構 The Kobeissi Letter（TKL）彙整的數據，美國費城半導體指數今年單日漲跌幅至少達 5% 的交易日有 33 天，不但創 2002 年網路泡沫破裂以來新高，同時也是去年總數的 3 倍以上。 網路券商Robinhood投資長季爾德（Stephanie Guild） …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:09:12+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2021/09/03142359/shutterstock_718606213-e1630650288544.jpg"
+    },
+    {
+      "title": "Google 測試環境遭入侵，Gemini 4 Hydrogen、Carbon 程式碼副本遭竊",
+      "link": "https://infosecu.technews.tw/2026/12/30/google-s-standalone-cloud-test-environment-hosting-gemini-models-hit-by-cyber-intrusion/?utm_source=flipboard&utm_content=other",
+      "summary": "Google 29 日證實，聖誕節期間其 Gemini 模型的獨立雲端測試環境遭遇網路入侵的事件，母公司 Alphabet 同日已向美國證券交易委員會（SEC）通報這起事件。 Google 透過官方部落格文章說明，攻擊者在 24、25 日利用一項涉及員工憑證的漏洞，進入託管模型的獨立雲端測試環境，取得 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:09:12+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/11/02132228/Coding-Hacker-Cyber.jpg"
+    },
+    {
+      "title": "AI 幻覺攻進法庭，連律師都被騙",
+      "link": "https://finance.technews.tw/2026/12/30/atty-admits-to-ai-citation-errors-in-fenwick-ftx-deal-fight/?utm_source=flipboard&utm_content=other",
+      "summary": "最近美國佛羅里達州聯邦法院處理一宗涉及加密貨幣交易所FTX倒閉案的延伸訴訟時，再度爆出AI幻覺爭議。一名代表投資人異議的律師愛德華雷曼（Edward Lehman），挑戰Fenwick & West律師事務所高達5,400萬美元的和解案時，坦承自己使用AI做法律研究與撰寫書狀，卻未妥善查證引註內容。 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:08:55+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2023/02/04102827/conny-schneider-3hkKv6WzjcE-unsplash.jpg"
+    },
+    {
+      "title": "從農民、K 型經濟到 Lisa，亞洲今年遭遇好壞排行榜",
+      "link": "https://technews.tw/2026/12/30/asia-best-worst-ranking-farmers-k-shaped-economy-lisa/?utm_source=flipboard&utm_content=other",
+      "summary": "回顧 2026 年亞洲情勢，幾家歡樂幾家愁。在美中關係趨穩下，若干國家經濟等級獲調升，堅韌軟實力成文化和經濟亮點；但消費者飽受通貨膨脹打擊，企業則苦於關稅與供應鏈中斷。 CNBC報導，越南和菲律賓今年獲得世界銀行（World Bank）調升為「中高所得」國家，寮國也在年底前脫離聯合國（UN）「最低度開 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:08:54+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/02/02184139/shutterstock_1686061366.jpg"
+    },
+    {
+      "title": "從「降低移工失聯率」開始，產業有責任落實外籍移工管理政策",
+      "link": "https://finance.technews.tw/2026/12/30/reducing-migrant-worker-runaway-rates-industry-management-responsibility/?utm_source=flipboard&utm_content=other",
+      "summary": "內政部 10 日公布 11 月最新戶口統計資料顯示，單月出生人口僅 7,923 人，累計今年前 11 個月新生兒為 85,404 人，年減 13.6%，我國人口成長也已連 35 個月負成長。出生率逐漸降低，勞動力短缺問題也逐漸擴大。加上我國國民教育程度提高以及家庭經濟環境的改善，許多行業確實已存在勞 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:08:54+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2025/07/04104712/construction-worker-495373_1280.jpg"
+    },
+    {
+      "title": "當 ChatGPT 走進房仲業，下一場房地產產業革命即將展開？",
+      "link": "https://finance.technews.tw/2026/12/30/openai-launches-real-estate-agent-tool-for-property-market/?utm_source=flipboard&utm_content=other",
+      "summary": "長期以來，房地產仲介被視為高度仰賴人力與經驗的傳統服務業。從撰寫吸引眼球的房屋銷售文案、協調攝影與修圖，到篩選潛在買家需求、追蹤交易期限與處理繁瑣的合約文件，房仲從業人員每日耗費大量時間在各類行政與行銷軟體之間切換。然而，隨著 OpenAI 正式推出「ChatGPT for Real Estate」 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:08:54+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/24153200/ChatGPT-for-Real-Estate_Real-Estate-Agent.jpg"
+    },
+    {
+      "title": "特斯拉車門把手設計恐使人受困，美擴大調查 370 萬輛車",
+      "link": "https://technews.tw/2026/12/30/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/?utm_source=flipboard&utm_content=other",
+      "summary": "隨著全球監管機關日益嚴格審視隱藏式電子車門把手設計，因為這類設計可能導致車內人員受困，美國汽車安全監管機構已將特斯拉車門把手調查範圍擴大至 370 萬輛車，增加特斯拉召回車輛的可能性。 路透社報導，美國國家公路交通安全管理局（NHTSA）瑕疵調查辦公室（Office of Defects Invest …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:08:53+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/02/03132729/eyosias-g-xiJnSir8mgk-unsplash.jpg"
+    },
+    {
+      "title": "明年亞洲熱門企業：專家推台積電、三星、海力士",
+      "link": "https://technews.tw/2026/12/30/top-asian-companies-tsmc-samsung-sk-hynix/?utm_source=flipboard&utm_content=other",
+      "summary": "明年（2027 年）亞洲熱門企業（應關注的企業）為何？日經調查顯示，專家推薦台灣台積電、韓國三星電子及 SK 海力士（SK Hynix），並關注不易受景氣波動影響的基礎設施相關企業。 在中國/香港市場部分，光大證券國際策略師伍禮賢看好不易受景氣波動影響的基礎設施相關企業，推薦國泰航空、核能發電大廠中國 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:08:46+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2022/02/08114552/shutterstock_2039203154.jpg"
+    },
+    {
+      "title": "2027 年 IPO 熱潮延續？OpenAI、Databricks 受矚",
+      "link": "https://finance.technews.tw/2026/12/30/2027-ipo-boom-openai-databricks/?utm_source=flipboard&utm_content=other",
+      "summary": "美國 IPO 市場 2027 年可望延續歷史性盛況，OpenAI 有望於 2027 年春季掛牌上市，資料分析軟體商 Databricks、AI 雲端服務商 Lambda 及 Nscale 也是市場矚目的 IPO 候選企業。 MarketWatch報導，IPO研究機構Renaissance Capita …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:08:46+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/01/06153452/shutterstock_2598044543.jpg"
+    },
+    {
+      "title": "美國議員再提綠色採購法案，擬砸 1.5 兆美元扶植潔淨能源產業",
+      "link": "https://technews.tw/2026/12/30/us-lawmakers-green-purchasing-bill-1-5-trillion-clean-energy/?utm_source=flipboard&utm_content=other",
+      "summary": "美國民主黨眾議員 Jared Huffman 與參議員 Elizabeth Warren 近日再度提出《綠色採購法案》（BUY GREEN Act），計劃未來 10 年投入 1.5 兆美元，透過政府採購及製造業補助，擴大美國製造的潔淨能源、再生能源及零排放相關產品需求，同時支持美國企業興建及改造生產 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:08:45+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/02/06140419/michael-wilson-Wp7wotWlbBk-unsplash.jpg"
+    },
+    {
+      "title": "民主黨擬嚴管 AI 馬斯克等五巨頭將赴國會作證",
+      "link": "https://technews.tw/2026/12/30/democrats-strict-ai-regulation-musk-tech-ceos-congress-testimony/?utm_source=flipboard&utm_content=other",
+      "summary": "美國民主黨明年 1 月掌控國會兩院後，將率先針對人工智慧（AI）產業開刀。馬斯克（Elon Musk）、奧特曼（Sam Altman）與祖克柏（Mark Zuckerberg）等五大科技巨頭執行長，已同意於明年 2 赴國會作證，這場聽證會將成為觀察民主黨 AI 監管力道的重要指標。 CNBC等外媒報導 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:08:45+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2024/08/29121013/shutterstock_1931158067.jpg"
+    },
+    {
+      "title": "把 8979 參數語音 AI 塞進 1 張 QR Code，尼泊爾團隊實現免下載掃碼發聲",
+      "link": "https://technews.tw/2026/12/30/ai-voice-model-single-qr-code/?utm_source=flipboard&utm_content=other",
+      "summary": "尼泊爾小型 AI 團隊 Ampixa Labs 宣布，已將一套完整的文字轉語音（TTS）模型放入單一 QR Code 中。掃描該 QR Code 即可開啟網頁，直接將文字轉為語音，使用者不需下載任何模型檔案。此版本的模型名為 sanoTTS，其中「sano」在尼泊爾語中意為「小」，目前版本大小為 2 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-30T01:08:45+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29115408/26435-numbers-how-small-a-neural-voice-can-get.png"
+    },
+    {
+      "title": "跨年防駭最強物理防禦，日瑞穗銀行乾脆關閉網銀 54 小時",
+      "link": "https://infosecu.technews.tw/2026/12/30/mizuhobank-online-banking/",
+      "summary": "如果防不過駭客，那不如就拔網路線吧。 當全球金融業積極推動數位轉型，強調全年無休的金融服務時，日本瑞穗銀行卻選 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T01:08:37+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/30090726/Mizuho_Bank_Roppongi_Branch-300x198.jpeg"
+    },
+    {
+      "title": "Claude AI收費方案比較｜免費版也能做簡報、試算表！Pro、Max、Ultra差在哪？",
+      "link": "https://www.bnext.com.tw/article/90109/claude-ai",
+      "summary": "Claude一個月多少錢？本文整理Claude免費版、Pro、Max、Ultra、Team價格，及與ChatGPT、Gemini差異。",
+      "source": "數位時代 BNext",
+      "published": "2026-12-30T01:08:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-eade80378d751f7c.png?w=1200&output=webp"
+    },
+    {
+      "title": "古巴一直是古巴，美國動武恐為全球第五大鈷礦儲量",
+      "link": "https://technews.tw/2026/12/30/cuba-remains-cuba-u-s-military-intervention-could-involve-the-worlds-fifth-largest-cobalt-reserves/",
+      "summary": "古巴共產政權自 1959 年建立以來，歷經冷戰、蘇聯解體及美國長達數十年的經濟制裁，為何美國選擇此時對古巴採取 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T01:07:29+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/03/17091814/jeremy-stewardson-ZGhfklSefAs-unsplash-300x192.jpg"
+    },
+    {
+      "title": "美國議員再提綠色採購法案，擬砸 1.5 兆美元扶植潔淨能源產業",
+      "link": "https://technews.tw/2026/12/30/us-lawmakers-green-purchasing-bill-1-5-trillion-clean-energy/",
+      "summary": "美國民主黨眾議員 Jared Huffman 與參議員 Elizabeth Warren 近日再度提出《綠色採 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T01:03:29+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/02/06140419/michael-wilson-Wp7wotWlbBk-unsplash-300x200.jpg"
+    },
+    {
+      "title": "從農民、K 型經濟到 Lisa，亞洲今年遭遇好壞排行榜",
+      "link": "https://technews.tw/2026/12/30/asia-best-worst-ranking-farmers-k-shaped-economy-lisa/",
+      "summary": "回顧 2026 年亞洲情勢，幾家歡樂幾家愁。在美中關係趨穩下，若干國家經濟等級獲調升，堅韌軟實力成文化和經濟亮 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T01:00:45+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/02/02184139/shutterstock_1686061366-300x194.jpg"
+    },
+    {
+      "title": "2026 半導體股走勢如雲霄飛車，創網路泡沫破裂以來最動盪一年",
+      "link": "https://finance.technews.tw/2026/12/30/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust/",
+      "summary": "根據全球資本市場研究機構 The Kobeissi Letter（TKL）彙整的數據，美國費城半導體指數今年單 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T00:50:47+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2021/09/03142359/shutterstock_718606213-300x200.jpg"
+    },
+    {
+      "title": "回信不用再一封封查資料！教你用Claude、ChatGPT、Gemini，讓AI找答案、擬回信",
+      "link": "https://1day1ai.bnextmedia.com.tw/articles/ai-email-reply-workflow",
+      "summary": "每天收到類似的客戶詢問，不必再逐封查資料。教你如何整理公司資料、連接信箱、設定專案指示，讓AI批次整理問題、擬好回信，並將確認過的答案累積下來。",
+      "source": "數位時代 BNext",
+      "published": "2026-12-30T00:48:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-cfb47fa333de73ac.jpg?w=1200&output=webp"
+    },
+    {
+      "title": "民主黨擬嚴管 AI 馬斯克等五巨頭將赴國會作證",
+      "link": "https://technews.tw/2026/12/30/democrats-strict-ai-regulation-musk-tech-ceos-congress-testimony/",
+      "summary": "美國民主黨明年 1 月掌控國會兩院後，將率先針對人工智慧（AI）產業開刀。馬斯克（Elon Musk）、奧特曼 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T00:45:33+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2024/08/29121013/shutterstock_1931158067-300x180.jpg"
+    },
+    {
+      "title": "特斯拉車門把手設計恐使人受困，美擴大調查 370 萬輛車",
+      "link": "https://technews.tw/2026/12/30/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/",
+      "summary": "隨著全球監管機關日益嚴格審視隱藏式電子車門把手設計，因為這類設計可能導致車內人員受困，美國汽車安全監管機構已將 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T00:40:12+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/02/03132729/eyosias-g-xiJnSir8mgk-unsplash-300x200.jpg"
+    },
+    {
+      "title": "Claude桌面版被爆暗藏裝置檢查模組！連電腦硬體、防毒設定都能查，哪些用戶受到影響？",
+      "link": "https://www.bnext.com.tw/article/93697/claude-umber-finch-spyware",
+      "summary": "Claude桌面版被發現內建隱藏檢查模組，能查詢電腦硬體、防毒設定及鍵鼠活動次數。Anthropic坦承檢查範圍過廣，公開道歉並全面停止測試。",
+      "source": "數位時代 BNext",
+      "published": "2026-12-30T00:40:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/1f51-1798532983.jpg?w=1200&output=webp"
+    },
+    {
+      "title": "Google 測試環境遭入侵，Gemini 4 Hydrogen、Carbon 程式碼副本遭竊",
+      "link": "https://infosecu.technews.tw/2026/12/30/google-s-standalone-cloud-test-environment-hosting-gemini-models-hit-by-cyber-intrusion/",
+      "summary": "Google 29 日證實，聖誕節期間其 Gemini 模型的獨立雲端測試環境遭遇網路入侵的事件，母公司 Al […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T00:34:35+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/11/02132228/Coding-Hacker-Cyber-300x200.jpg"
+    },
+    {
+      "title": "把 8979 參數語音 AI 塞進 1 張 QR Code，尼泊爾團隊實現免下載掃碼發聲",
+      "link": "https://technews.tw/2026/12/30/ai-voice-model-single-qr-code/",
+      "summary": "尼泊爾小型 AI 團隊 Ampixa Labs 宣布，已將一套完整的文字轉語音（TTS）模型放入單一 QR C […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T00:30:30+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29115408/26435-numbers-how-small-a-neural-voice-can-get-300x200.png"
+    },
+    {
+      "title": "明年亞洲熱門企業：專家推台積電、三星、海力士",
+      "link": "https://technews.tw/2026/12/30/top-asian-companies-tsmc-samsung-sk-hynix/",
+      "summary": "明年（2027 年）亞洲熱門企業（應關注的企業）為何？日經調查顯示，專家推薦台灣台積電、韓國三星電子及 SK […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T00:20:54+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2022/02/08114552/shutterstock_2039203154-300x199.jpg"
+    },
+    {
+      "title": "2027 年 IPO 熱潮延續？OpenAI、Databricks 受矚",
+      "link": "https://finance.technews.tw/2026/12/30/2027-ipo-boom-openai-databricks/",
+      "summary": "美國 IPO 市場 2027 年可望延續歷史性盛況，OpenAI 有望於 2027 年春季掛牌上市，資料分析軟 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T00:15:06+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/01/06153452/shutterstock_2598044543-300x200.jpg"
+    },
+    {
+      "title": "從「降低移工失聯率」開始，產業有責任落實外籍移工管理政策",
+      "link": "https://finance.technews.tw/2026/12/30/reducing-migrant-worker-runaway-rates-industry-management-responsibility/",
+      "summary": "內政部 10 日公布 11 月最新戶口統計資料顯示，單月出生人口僅 7,923 人，累計今年前 11 個月新生 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T00:10:05+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2025/07/04104712/construction-worker-495373_1280-300x200.jpg"
+    },
+    {
+      "title": "韓國發布 AI 代理個資指南：用戶按了批准，業者仍有保護義務，不能轉嫁責任",
+      "link": "https://techorange.com/2026/12/30/south-korea-pipc-agentic-ai-privacy-guide/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "summary": "韓國個人情報保護委員會（Personal Information Protection Commission，下稱韓國個資委）於 12/28 發布《代理型 AI 個資處理指南》，回應 AI 代理（AI agent）普及後浮上檯面的責任問題：代理替用戶訂房、購物時自行查詢、傳送個資，出了錯該由誰負責？韓國個資委在新聞稿中指出，Pickle、Meta 的 Muse 等代理服務已積…",
+      "source": "TechOrange 科技報橘",
+      "published": "2026-12-30T00:10:00+00:00",
+      "image": "https://techorange.com/app/uploads/2026/12/7c334c82a6162c77-720x400.jpg"
+    },
+    {
+      "title": "AI 幻覺攻進法庭，連律師都被騙",
+      "link": "https://finance.technews.tw/2026/12/30/atty-admits-to-ai-citation-errors-in-fenwick-ftx-deal-fight/",
+      "summary": "如果律師在書狀引用的判決確實存在，案號正確、法院與法官姓名都查得到，唯獨翻遍整份判決書後，卻找不到律師所主張的 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-30T00:00:06+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2023/02/04102827/conny-schneider-3hkKv6WzjcE-unsplash-300x185.jpg"
+    },
+    {
+      "title": "中國首部全面性 AI 法草案送審！「關鍵 AI」設特別規定，開源模型責任歸屬待釐清",
+      "link": "https://techorange.com/2026/12/30/china-takes-first-step-on-ai-law/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "summary": "中國首部全面性 AI 法案，12 月 28 日送交全國人大常委會初審。官方通訊社《新華社》公布的摘要顯示，草案共 6 章 81 條，將建立涵蓋 AI 全生命週期的安全風險防治體系，並對未履行安全義務、導致安全風險或嚴重後果等情形，明定法律責任。 《Decrypt》指出，中國境外有數百萬人使用中國 AI 模型，但模型被下載之後，原開發者還要負多少責任，目前沒有答案。對已導入或正…",
+      "source": "TechOrange 科技報橘",
+      "published": "2026-12-30T00:00:00+00:00",
+      "image": "https://techorange.com/app/uploads/2026/12/a03468774b7d7cf3-720x498.jpg"
+    },
+    {
+      "title": "當 ChatGPT 走進房仲業，下一場房地產產業革命即將展開？",
+      "link": "https://finance.technews.tw/2026/12/30/openai-launches-real-estate-agent-tool-for-property-market/",
+      "summary": "長期以來，房地產仲介被視為高度仰賴人力與經驗的傳統服務業。從撰寫吸引眼球的房屋銷售文案、協調攝影與修圖，到篩選 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T23:50:17+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/24153200/ChatGPT-for-Real-Estate_Real-Estate-Agent-300x166.jpg"
+    },
+    {
+      "title": "刪掉對話還不夠！ChatGPT 記憶功能要另外檢查，已刪紀錄最長可能留 30 天",
+      "link": "https://infosecu.technews.tw/2026/12/30/chatgpts-memory-feature-raises-privacy-concerns/",
+      "summary": "彭博社（Bloomberg）記者戴維·艾芭（Davey Alba）於 2026 年 12 月 27 日接受《B […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T23:40:12+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2023/02/08092734/shutterstock_2245965143-300x188.jpg"
+    },
+    {
+      "title": "GitHub 出現假修補真 ClickFix 的惡意留言，使用者恐不疑有他下載惡意程式碼",
+      "link": "https://infosecu.technews.tw/2026/12/30/github-fake-fix-clickfix-malicious-comments-malware/",
+      "summary": "GitHub 早已成為研究人員回報漏洞與程式錯誤，並提供解決方案、緩解措施或替代方法的園地。如今，資安研究人員 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T23:30:52+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/24120239/IMG_5315-300x169.jpg"
+    },
+    {
+      "title": "把討論錄成 Podcast 餵給 AI 代理，瑞典新創辦公室電話亭被擠爆",
+      "link": "https://technews.tw/2026/12/30/all-my-employees-talk-to-ai-out-loud-our-phone-booths-are-always-full/",
+      "summary": "開發以 AI 代理人為核心的電腦瑞典新創公司 Vesence 共同創辦人 Ludvig Swanström 表 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T23:20:52+00:00",
+      "image": ""
+    },
+    {
+      "title": "BMW 第六代大圓柱電池的產業突圍與豪賭",
+      "link": "https://technews.tw/2026/12/30/bmw-sixth-generation-cylindrical-batteries-breakthrough-gamble/",
+      "summary": "BMW 公布第六代高壓動力電池的核心細節，宣布捨棄沿用多年的方形電芯，轉向直徑 46mm 大圓柱路線（有 46 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T23:00:18+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/28174948/1920_DI26_000610755-150x150.jpg"
+    },
+    {
+      "title": "【科技早餐】台達電泰國擴產約 132 億元！台灣矽光子產業拚 2031 年全球市占五成",
+      "link": "https://techorange.com/2026/12/30/delta-thailand-ai-expansion/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "summary": "【科技早餐】今天精選 8 則國內外重要科技新聞。 ＊台達電泰國擴產約 132 億元，泰國成集團研發與營運重鎮 泰國投資促進委員會（BOI）12 月 28 日核准台達電（Delta Electronics）旗下泰達電約 136 億泰銖（約新台幣 132 億元）的擴產計畫，將擴大 AI 伺服器與資料中心所需的電路板、電路板組裝件及電力系統設備產能，預計 2027 年 10 月投產…",
+      "source": "TechOrange 科技報橘",
+      "published": "2026-12-29T21:30:00+00:00",
+      "image": "https://techorange.com/app/uploads/2026/12/76274f68f28ff8a7-720x412.png"
+    },
+    {
+      "title": "ASUS文書筆電直降6888元！新年用Vivobook 14提高工作效率。",
+      "link": "https://www.cool3c.com/article/255206",
+      "summary": "ASUS 華碩 Vivobook 14 14吋文書筆電金色(Intel Core 5 120U/8G/512G/W11/X1404VA-0581C120U)是針對大學生、行政上班族與日常行動辦公族群打造的14吋輕薄文書筆電。這款機型的核心亮點包含Intel Core 5 120U(10核12緒)處理器搭512GB PCIe 4.0 SSD、1.4kg輕量與17.9mm薄型機身…",
+      "source": "Cool3c",
+      "published": "2026-12-29T19:07:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/29042dd5-2887-42e2-8a01-b1134d6ed645.jpg"
+    },
+    {
+      "title": "連ZEISS蔡司都有出蒸氣眼罩？下殺88折一片不到31元，讓眼睛安心下班18分鐘。",
+      "link": "https://www.cool3c.com/article/255205",
+      "summary": "說到蒸氣眼罩，多數人第一個想到的應該是去日本藥妝店必囤的花王美舒律，不過大家知道，平常買相機鏡頭、配眼鏡時會接觸到的德國百年光學品牌ZEISS蔡司，竟然也有推出蒸氣眼罩嗎？ 這款ZEISS蔡司Warm Eye Masks蒸氣眼罩採用40～43°C溫熱蒸氣設計，平均發熱時間大約18分鐘，目前PChome有88折優惠，平均一片不到31元。",
+      "source": "Cool3c",
+      "published": "2026-12-29T18:11:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/c669257e-62e3-4444-ba09-9f971c57b85c.jpg"
+    },
+    {
+      "title": "世界最小聖誕樹只有一個分子，39 個碳原子拼出「聖誕烯」",
+      "link": "https://technews.tw/2026/12/29/christmascene/?utm_source=flipboard&utm_content=other",
+      "summary": "世界上最小的聖誕樹究竟能有多小？答案是只有一個分子那麼大，高約一奈米，足足比客廳裡常見的聖誕樹矮了 15 億倍，大約得把 5 萬個排成一列，才能橫跨一根人類頭髮的寬度（約為 60-100 微米）。這棵由葡萄牙、瑞士與德國跨國團隊聯手打造的單層分子，僅由 39 個碳原子構成，由於芳香族碳環分子的命名習 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T14:42:34+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/28114005/Christmascene-02.jpg"
+    },
+    {
+      "title": "世界最小聖誕樹只有一個分子，39 個碳原子拼出「聖誕烯」",
+      "link": "https://technews.tw/2026/12/29/christmascene/",
+      "summary": "世界上最小的聖誕樹究竟能有多小？答案是只有一個分子那麼大，高約一奈米，足足比客廳裡常見的聖誕樹矮了 15 億倍 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T14:10:41+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/28114005/Christmascene-02-300x166.jpg"
+    },
+    {
+      "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
+      "link": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/?utm_source=flipboard&utm_content=other",
+      "summary": "Instagram 負責人 Adam Mosseri 坦言，原以為 OpenAI 會在 2026 年底前上市，且會有一家 AI 實驗室全年大多時間領先，結果兩項預測都沒有成真。 Instagram 負責人 Adam Mosseri 回顧自己對 2026 年 AI 產業的預測，承認有兩項失準。《Busi …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T13:32:20+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29184300/Gemini_Generated_Image_fbe48d1ef2da2e2f.jpeg"
+    },
+    {
+      "title": "MyData爆資安事件 數發部：45萬戶籍資料恐被不當下載",
+      "link": "https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded/?utm_source=flipboard&utm_content=other",
+      "summary": "數發部今天表示，駭客利用人工智慧（AI）工具，繞過個人化資料自主運用（MyData）身分驗證程式，透過內政部戶籍資料庫與 MyData 系統的程式界面（API），取得戶籍及國民身分證資料，共 45 萬 8,986 戶的戶籍資料可能遭不當下載或讀取，30 日上午 10 時起，MyData 網站上會公告 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T13:31:20+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29201036/TechNews-2026-12-29-20.09.16.png"
+    },
+    {
+      "title": "強化半導體測試設備維修量能！南茂砸 2.28 億元取得捷創 7.74% 股權",
+      "link": "https://finance.technews.tw/2026/12/29/chipmos-jtron-stock/?utm_source=flipboard&utm_content=other",
+      "summary": "積體電路封測大廠南茂科技宣布，計畫以新台幣（下同）2.278 億元參與半導體設備技術服務大廠捷創科技的私募普通股現金增資案，預計取得 7.74% 股權，深化雙方在半導體測試設備技術服務、維修量能與智慧製造系統整合的夥伴關係。 南茂在重訊中表示，預計以每股 134 元，認購 170 萬股，交易總金額達 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T13:31:02+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2025/07/22112207/shutterstock_350350565.jpg"
+    },
+    {
+      "title": "赴美設廠成本與回收壓力浮現，台積電曾走過艱辛韓廠如今也遇上",
+      "link": "https://finance.technews.tw/2026/12/29/costs-and-payback-pressures-emerge-for-us-manufacturing-expansion/?utm_source=flipboard&utm_content=other",
+      "summary": "過去，台積電及其供應鏈廠商赴美布局時，曾面臨建廠成本高漲、人才短缺及在地供應鏈不成熟等諸多挑戰。如今，韓國半導體供應鏈業者也面臨類似困境。 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T13:31:02+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/04/17052914/SAMSUNG-TEXES.png"
+    },
+    {
+      "title": "Megaspeed 遭起訴涉華碩伺服器，華碩聲明：依法執行審查",
+      "link": "https://finance.technews.tw/2026/12/29/megaspeed-sued-asus-servers-statement/?utm_source=flipboard&utm_content=other",
+      "summary": "雲端運算公司 Megaspeed 因涉嫌共謀轉移伺服器，28 日遭新加坡檢方起訴，指控之一涉及向 Superphi 公司出售 64 台搭載輝達（NVIDIA）H800 晶片的華碩伺服器。華碩今天聲明表示，每筆交易皆依據當時施行的法規執行盡職調查與認識客戶審查；若主管機關要求提供協助，將全力配合。 華碩 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T13:30:57+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/03/23142754/ASUS-Logo.jpeg"
+    },
+    {
+      "title": "東元攜手台廠簽署 MOU，搶攻國產氫能巴士商機",
+      "link": "https://technews.tw/2026/12/29/teco-hydrogen-valley-power-mou-domestic-hydrogen-bus/?utm_source=flipboard&utm_content=other",
+      "summary": "此次活動展出首輛國產市區型氫能巴士及城際型氫能巴士原型車，東元提供 TPower+ 235 kW 直驅動力系統，採用永磁同步馬達設計，峰值功率達 235 kW、額定功率為 145 kW，最大扭矩及額定扭矩分別為 3,100 Nm 及 1,055 Nm，可滿足車輛起步、爬坡及不同載重條件下的動力需求。 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T13:30:56+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29163045/hydrogen-bus.jpg"
+    },
+    {
+      "title": "眾達-KY 估 CPO 量產仍待 2028 年，馬國新廠明上半年逐步放量",
+      "link": "https://technews.tw/2026/12/29/pcl-financial-report/?utm_source=flipboard&utm_content=other",
+      "summary": "眾達-KY 週一（28 日）舉辦法說會，分享共同封裝光學（CPO）技術布局及與博通的合作進度。公司指出，CPO 具備降低銅線傳輸損耗、減少功耗及提升頻寬等優勢，目前客戶技術發展主要朝 Scale-up Network 與 Scale-out Network 兩種架構推進。 眾達-KY 表示，博通目前的 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T13:29:33+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2025/05/29134330/Cadence_3d-ic-shutterstock-.jpg"
+    },
+    {
+      "title": "南茂砸 16.8 億建自動倉儲大樓，另簽 240 億聯貸；宇瞻亦加碼籌資 50 億",
+      "link": "https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money/?utm_source=flipboard&utm_content=other",
+      "summary": "半導體封測廠南茂今（29 日）公告簽訂 240 億元聯合授信合約，由合庫銀行、臺灣銀行、彰化銀行、華南銀行及國泰世華銀行擔任統籌主辦銀行，共 8 家銀行組成的聯合授信銀行團，支應中長期產能擴充投資及營運週轉金需求。 聯貸期限自首次動用日起算 7 年，相關限制及承諾事項依聯合授信合約辦理。南茂表示，本次 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T13:29:33+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2024/10/25083258/chip.jpg"
+    },
+    {
+      "title": "白宮指北京利用古巴為據點，監控美國敏感軍事通信和活動",
+      "link": "https://technews.tw/2026/12/29/white-house-beijing-cuba-base-monitor-us-military-communications/?utm_source=flipboard&utm_content=other",
+      "summary": "白宮在發動對古巴的軍事打擊行動後發表事實清單，指古巴將自己變成了中國、俄羅斯、伊朗等美國的外國對手的戰略據點。談到中國時，白宮說，北京正在美國家門口擴大間諜活動，並利用不斷擴大的情報部署，監控美國東南部地區的敏感軍事通信和軍事活動。 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T13:29:32+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29183548/12019-havana-1613263.jpg"
+    },
+    {
+      "title": "經典配置「股六債四」被嚴重誤解！渣打首席投資總監喊 2027 很管用",
+      "link": "https://finance.technews.tw/2026/12/29/classic-configuration/?utm_source=flipboard&utm_content=other",
+      "summary": "過去四年來，市場上不斷有人宣稱「股 6 債 4」投資組合的時代已經結束，但這樣的說法未免言過其實，渣打銀行財富方案全球首席投資總監布思哲（Steve Brice）認為將 60% 的資金配置於股票、40% 配置於債券，向來就未必是每位投資人的最佳選擇，卻也不至於在一夕之間失去價值。 市場過度渲染股債配置 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T13:29:09+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/24135740/adam-smigielski-K5mPtONmpHM-unsplash.jpg"
+    },
+    {
+      "title": "MyData 爆資安事件，數發部：45 萬戶籍資料恐被不當下載",
+      "link": "https://infosecu.technews.tw/2026/12/29/mydata-security-breach-moda-household-records-downloaded/",
+      "summary": "數發部今天表示，駭客利用人工智慧（AI）工具，繞過個人化資料自主運用（MyData）身分驗證程式，透過內政部戶 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T12:12:08+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29201036/TechNews-2026-12-29-20.09.16-300x169.png"
+    },
+    {
+      "title": "致敬Sony Xperia Play之作AYANEO Pocket PLAY手機將在2027年初於群募上架，復刻滑蓋搖桿經典設計",
+      "link": "https://www.cool3c.com/article/255237",
+      "summary": "中國復古遊戲機品牌AYANO在2026年即多次預告將推出致敬Sony在2011年所推出的Xperia Play手機，標榜透過現代化技術將經典重塑；AYANEO在2026年即將結束之際公布這款採用具備滑蓋搖桿與完整肩鍵配置的AYANEO Pocket PLAY於2027年1月在Kickstarter啟動全球募資，主打搭載客製化AYANEO OS，在離線也能夠暢玩遊戲；不過AYA…",
+      "source": "Cool3c",
+      "published": "2026-12-29T11:42:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/0bb024d7-307e-4e22-a0ec-9fe134b3d1ba.webp"
+    },
+    {
+      "title": "林之晨、黃立成等5大投資人出手！《Shark Tank Taiwan》把投資談判搬進實境秀，首季吸金破億元｜Meet創業小聚",
+      "link": "https://meet.bnext.com.tw/articles/view/53768",
+      "summary": "Shark Tank Taiwan 集結林之晨、黃立成等 5 位跨界投資人，無預先審閱資料、真實還原募資攻防，首季投資協議金額已突破新台幣 1 億元。",
+      "source": "Meet 創業小聚",
+      "published": "2026-12-29T11:40:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/te79-1798544519.jpg/w_2000,output_webp"
+    },
+    {
+      "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
+      "link": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
+      "summary": "Instagram 負責人 Adam Mosseri 坦言，原以為 OpenAI 會在 2026 年底前上市， […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T10:50:28+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29184300/Gemini_Generated_Image_fbe48d1ef2da2e2f-300x169.jpeg"
+    },
+    {
+      "title": "白宮指北京利用古巴為據點，監控美國敏感軍事通信和活動",
+      "link": "https://technews.tw/2026/12/29/white-house-beijing-cuba-base-monitor-us-military-communications/",
+      "summary": "白宮在發動對古巴的軍事打擊行動後發表事實清單，指古巴將自己變成了中國、俄羅斯、伊朗等美國的外國對手的戰略據點。 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T10:40:13+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29183548/12019-havana-1613263.jpg"
+    },
+    {
+      "title": "70家台灣新創前進CES 2027！縱藝科技奪最高創新獎，TTA十年拚40億元國際訂單｜Meet創業小聚",
+      "link": "https://meet.bnext.com.tw/articles/view/53767",
+      "summary": "TTA將帶領70家台灣科技新創攜手137家供應鏈夥伴前進CES 2027，5組團隊獲創新獎，縱藝科技更首度為台灣新創拿下最佳創新獎。",
+      "source": "Meet 創業小聚",
+      "published": "2026-12-29T10:17:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/a5j5-1798540248.jpg/w_2000,output_webp"
+    },
+    {
+      "title": "跨年領錢注意！台新、永豐等4銀行12/31起陸續停機，恢復時間、臨櫃提款、帳號異動一次看",
+      "link": "https://www.bnext.com.tw/article/93698/bank-merger-downtime-2027",
+      "summary": "台新新光、永豐京城2027年元旦合併，4銀行12/31起陸續停機。本文整理恢復時間、提款方式及帳號、APP異動。",
+      "source": "數位時代 BNext",
+      "published": "2026-12-29T10:16:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-893d970b38b348b0.png?w=1200&output=webp"
+    },
+    {
+      "title": "羅技MX Master 4現折900元 旗艦級商務滑鼠、支援觸覺回饋、70天續航力",
+      "link": "https://www.cool3c.com/article/255235",
+      "summary": "羅技的MX系列滑鼠受到許多商務人士青睞，而這款MX Master 4是該系列的旗艦級產品。這款滑鼠最大的特色在於支援觸覺回饋，使用時能透過震動感受到不同操作的回饋，例如調整滑桿、切換桌面等，且它也支援Actions Ring快捷環功能，可以用游標迅速點擊儲存好的快捷鍵。這款滑鼠功能豐富，缺點就是價格偏高，剛上市時售價為4190元。不過它目前有900元的折扣，折扣後售價3290…",
+      "source": "Cool3c",
+      "published": "2026-12-29T10:16:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/2fc51c88-d2d1-40bd-b175-e4639b006551.webp"
+    },
+    {
+      "title": "眾達-KY 估 CPO 量產仍待 2028 年，馬國新廠明上半年逐步放量",
+      "link": "https://technews.tw/2026/12/29/pcl-financial-report/",
+      "summary": "眾達-KY 週一（28 日）舉辦法說會，分享共同封裝光學（CPO）技術布局及與博通的合作進度。公司指出，CPO […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T09:46:31+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2025/05/29134330/Cadence_3d-ic-shutterstock-.jpg"
+    },
+    {
+      "title": "專攻年輕潮拍！OPPO Reno17雙機齊發 大電量配3D貓影背蓋1/4開賣",
+      "link": "https://www.technice.com.tw/3c/334518/",
+      "summary": "OPPO 宣布推出全新 Reno17 系列，涵蓋 Reno17 與 Reno17 F 雙機，以「自在做自己，百變生命力」為核心，將於 1 月 4 日起於全台通路開賣，售價 NT$19,990 元起。新機主打「探索藍」裸視懸浮工藝「3D 浮光貓影」與靈動貓眼鏡頭設計，最高搭載前後 5,000 萬畫素四鏡頭、真實色彩影像引擎與 POP 相機 2.0，並配備 8,000mAh 超大…",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T09:41:59+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/圖-Reno17-提供「探索藍」、「月海白」、「漫野棕」三色；Watch-5-提供「流光紫」與「星曜黑」兩款配色.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "Megaspeed 遭起訴涉華碩伺服器，華碩聲明：依法執行審查",
+      "link": "https://finance.technews.tw/2026/12/29/megaspeed-sued-asus-servers-statement/",
+      "summary": "雲端運算公司 Megaspeed 因涉嫌共謀轉移伺服器，28 日遭新加坡檢方起訴，指控之一涉及向 Superp […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T09:40:25+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/03/23142754/ASUS-Logo-300x168.jpeg"
+    },
+    {
+      "title": "特斯拉新專利曝光！雙晶片故障備援設計確保自駕車安全停車",
+      "link": "https://www.technice.com.tw/technology/autosystem/334552/",
+      "summary": "特斯拉（Tesla）持續強化自動駕駛系統的安全設計，近期公開兩項專利申請，提出利用雙運算晶片與獨立安全控制系統，在其中一顆晶片故障時，仍能讓車輛執行安全停車程序。不過，隨著全自動輔助駕駛（FSD）軟體持續升級，外界也開始關注現有AI4運算平台是否保有足夠的備援能力。雖然特斯拉宣稱AI4具備完整故障切換備援機制，但目前仍未公開單顆晶片在故障情境下，能夠獨立承擔多少自動駕駛工作負…",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T09:40:08+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/Screen-Shot-2019-04-22-at-2.48.22-PM-1-e1555961353311.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "AI工具繞過MyData身分驗證 數發部籲強化API驗證及系統安全管理",
+      "link": "https://www.technice.com.tw/techmanage/infosecurity/334548/",
+      "summary": "隨著人工智慧(AI)技術快速發展，駭客攻擊手法日益複雜，近期國內外資安威脅持續升高，並發生多起重大資安事件。為強化資安事件資訊公開及社會溝通，行政院指示數位發展部定期召開資安議題例行性記者會。今（29）日召開首次記者會，以「近期重要資安事件及應處作為」為題，說明近期重要資安事件及政府應處作為，並針對 MyData 系統資安事件與應處作為進行完整說明。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T09:30:09+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2024/07/MODA2.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "從賽事預判到瞬間捕捉，運動攝影師沙拉暢談 Canon EOS R6 Mark III 的實戰表現",
+      "link": "https://www.techbang.com/posts/136108-canon-eos-r6-mark-iii-ft-sports-photographer-salada?utm_source=flipboard&utm_content=other",
+      "summary": "運動攝影師沙拉分享Canon EOS R6 Mark III，其40fps高速連拍與AI追焦是捕捉球賽的利器。Canon EOS R6 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T09:30:00+00:00",
+      "image": "https://cdn2.techbang.com/system/images/804639/original/bb0f4443f89f6522df1bb0a0f795b8ee.jpg?1798428172"
+    },
+    {
+      "title": "輝達開發2兆參數模型Nemotron 預計2027年於Vera Rubin平台推出",
+      "link": "https://www.technice.com.tw/issues/334545/",
+      "summary": "輝達（NVIDIA）持續擴大開放權重人工智慧（AI）模型布局，預計2027年推出新一代Nemotron旗艦模型，總參數量將達約2兆，每次推論啟用約1,000億參數。輝達預訓練研究員格里戈列夫（George Grigorev）近期接受MTS Markets訪問時透露，相關模型目前仍在開發中，預計明年稍晚正式推出。除了擴大模型規模，輝達也將提高推論速度及運算效率列為重點，希望結合…",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T09:25:32+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/英偉達智慧運算中心.png",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "只有JPG也能改海報！實測Nano Banana 3，換日期、改文字、擷取插圖都不用重做",
+      "link": "https://1day1ai.bnextmedia.com.tw/articles/nano-banana-3-gemini-image-editing-tutorial",
+      "summary": "找不到設計原檔，也能修改舊海報。換日期、換講者、換品牌色，還能把插圖去背拿去做簡報，中文字也沒有變成亂碼。",
+      "source": "數位時代 BNext",
+      "published": "2026-12-29T09:15:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-9feeec7e4dc02aa1.jpg?w=1200&output=webp"
+    },
+    {
+      "title": "南茂砸 16.8 億建自動倉儲大樓，另簽 240 億聯貸；宇瞻亦加碼籌資 50 億",
+      "link": "https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money/",
+      "summary": "半導體封測廠南茂今（29 日）公告簽訂 240 億元聯合授信合約，由合庫銀行、臺灣銀行、彰化銀行、華南銀行及國 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T09:09:34+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2024/10/25083258/chip-300x225.jpg"
+    },
+    {
+      "title": "強化半導體測試設備維修量能！南茂砸 2.28 億元取得捷創 7.74% 股權",
+      "link": "https://finance.technews.tw/2026/12/29/chipmos-jtron-stock/",
+      "summary": "積體電路封測大廠南茂科技宣布，計劃以新台幣（下同）2.278 億元參與半導體設備技術服務大廠捷創科技的私募普通 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T08:50:22+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2025/07/22112207/shutterstock_350350565-300x200.jpg"
+    },
+    {
+      "title": "經典配置「股六債四」被嚴重誤解！渣打首席投資總監喊 2027 很管用",
+      "link": "https://finance.technews.tw/2026/12/29/classic-configuration/",
+      "summary": "過去四年來，市場上不斷有人宣稱「股 6 債 4」投資組合的時代已經結束，但這樣的說法未免言過其實，渣打銀行財富 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T08:47:55+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/24135740/adam-smigielski-K5mPtONmpHM-unsplash-300x200.jpg"
+    },
+    {
+      "title": "赴美設廠成本與回收壓力浮現，台積電曾走過艱辛韓廠如今也遇上",
+      "link": "https://finance.technews.tw/2026/12/29/costs-and-payback-pressures-emerge-for-us-manufacturing-expansion/",
+      "summary": "過去，台積電及其供應鏈廠商赴美布局時，曾面臨建廠成本高漲、人才短缺及在地供應鏈不成熟等諸多挑戰。如今，韓國半導 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T08:45:22+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/04/17052914/SAMSUNG-TEXES.png"
+    },
+    {
+      "title": "AI越強人類就越幸福？微軟CEO示警：AI代理必須設緊急煞車",
+      "link": "https://www.technice.com.tw/issues/ai/334541/",
+      "summary": "全球科技企業持續投入人工智慧（AI）基礎設施，但AI技術進步是否必然改善人類生活，開始受到業界領袖關注。微軟（Microsoft）執行長納德拉（Satya Nadella）27日發表文章指出，AI模型能力不斷提升，並不代表社會一定會變得更好。他同時呼籲，企業應將自主型AI代理視為潛在內部安全風險，建立獨立的監督機制，並確保授權人員能隨時啟動「緊急煞車」，停止AI系統執行任務。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T08:44:19+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/微軟-AI-緊急停止介面.png",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "全球儲能裝置量明年上看 638 GWh，鈉離子、鐵空氣電池搶攻長時儲能",
+      "link": "https://www.inside.com.tw/article/43283-energy-storage-had-a-big-2026-its-future-looks-even-brighter",
+      "summary": "全球儲能市場中，鋰電池雖為主流，但其時長有限。為滿足數十至百小時的長時儲能（long-duration storage）需求，鈉離子、鐵空氣等新技術正走向商用，已獲重要訂單，預計 2027 年後開始交付。",
+      "source": "INSIDE 硬塞的網路趨勢觀察",
+      "published": "2026-12-29T08:44:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2025/08/da63e861-7275-435a-8234-1fa6d04f6bbb.png"
+    },
+    {
+      "title": "NASA 慶羅曼太空望遠鏡首波影像公開，免費開放「認養像素」領專屬紀念證書",
+      "link": "https://technews.tw/2026/12/29/nasa-launches-adopt-a-pixel-to-mark-nancy-roman-space-telescope-images/?utm_source=flipboard&utm_content=other",
+      "summary": "美國太空總署（NASA）為慶祝南希·格蕾絲·羅曼太空望遠鏡（Nancy Grace Roman Space Telescope）首度公開七張深空影像，於 NASA 科學網站推出免費「認養一顆像素」（Adopt a Pixel）活動。民眾無需專業設備，即可在距離地球約 7,500 光年的「船底座星雲複 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T08:39:55+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/08095443/Romans-First-Images-Carina-Nebula-Complex.jpeg"
+    },
+    {
+      "title": "東元攜手台廠簽署 MOU，搶攻國產氫能巴士商機",
+      "link": "https://technews.tw/2026/12/29/teco-hydrogen-valley-power-mou-domestic-hydrogen-bus/",
+      "summary": "東元電機今（29）日宣布，攜手氫谷動能及國內產研單位、產業夥伴簽署「氫巴與次系統合作開發備忘錄」（MOU），共 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T08:39:05+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29163045/hydrogen-bus.jpg"
+    },
+    {
+      "title": "中保科立保科技攜手統一超商 導入AI智慧門市動線偵測系統",
+      "link": "https://www.technice.com.tw/issues/ai/334540/",
+      "summary": "為精準掌握零售業空間停留熱區並兼顧防損管理，將前瞻行為辨識技術轉化為實質營運助力，中保科技集團旗下立保科技與統一超商攜手合作，分別於7-ELEVEN「台中清水綻門市」及「高雄夢時代一門市」，導入由立保科技與中保科技科研單位共同研發的「AI 智慧門市動線行為偵測系統」。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T08:33:52+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/中保科技集團旗下立保科技與統一超商攜手合作，導入「AI-智慧門市動線行為偵測系統」.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "AI Demo 越來越容易做，台灣新創靠什麼贏？從 BRICKS 與 Vernus AI 看下一個護城河",
+      "link": "https://techorange.com/2026/12/29/ai-startup-project-hatcher-x-sparklabs-taiwan/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "summary": "2026 年底，近 150 位來自美國、新加坡、日本、韓國等地的投資人與企業代表，擠進台灣科技新創基地（TTA）。台上，十餘支台灣 AI 新創輪番 pitch（提案），為期 12 週的 Project Hatcher x SparkLabs Taiwan AI 新創全球化加速計畫在這天收尾。根據新創加速器暨創投基金 SparkLabs Taiwan，這是 Google 首度在…",
+      "source": "TechOrange 科技報橘",
+      "published": "2026-12-29T08:32:25+00:00",
+      "image": "https://techorange.com/app/uploads/2026/12/66b2f4a784ee0c59-720x542.jpg"
+    },
+    {
+      "title": "NASA 慶羅曼太空望遠鏡首波影像公開，免費開放「認養畫素」領專屬紀念證書",
+      "link": "https://technews.tw/2026/12/29/nasa-launches-adopt-a-pixel-to-mark-nancy-roman-space-telescope-images/",
+      "summary": "美國太空總署（NASA）為慶祝南希·格蕾絲·羅曼太空望遠鏡（Nancy Grace Roman Space T […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T08:30:34+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/08095443/Romans-First-Images-Carina-Nebula-Complex.jpeg"
+    },
+    {
+      "title": "AI也要領薪水？Anthropic驚傳曾討論給Claude「人權」與銀行帳戶，官方急發聲明澄清",
+      "link": "https://www.techbang.com/posts/135983-anthropic-s1-filing-ai-salaries-bank-accounts",
+      "summary": "Anthropic 傳出討論給予 Claude 模型福利，甚至為其開立帳戶。S-1 文件揭露模型福利恐成商業隱憂。雖然科學界對 AI 意識尚無共識，Anthropic 仍針對 AI 意...剛在上個月以超過 1 兆美元估值掛牌上市的 …",
+      "source": "Flipboard 科技專區",
+      "published": "2026-12-29T08:30:00+00:00",
+      "image": "https://cdn2.techbang.com/system/excerpt_images/135983/original/70acd42759fb54db30e1c8142e937504.jpg?1797841721"
+    },
+    {
+      "title": "商務先決 羅技MX Anywhere 2S特價1390元 跨裝置操作、玻璃桌面能用還有四向滾輪",
+      "link": "https://www.cool3c.com/article/255232",
+      "summary": "MX Anywhere 2S是羅技商務滑鼠的經典款，賣了多年還在賣，靠的不是新功能而是該有的都有。雖然它是舊版產品但勝在價格便宜，且仍具備四向滾輪，對於經常需要左右滾動試算表，或經常瀏覽網頁的人來說很方便。現在PChome特價1390元，是可以入手的特價價位，對於想找穩定好用的行動滑鼠的人來說可以考慮看看。經典不敗商務滑鼠 具備四向滾輪MX Anywhere 2S是款經典的產…",
+      "source": "Cool3c",
+      "published": "2026-12-29T08:13:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/10e59ce5-f339-424c-9ce5-6c7ec9ea39a7.webp"
+    },
+    {
+      "title": "外媒爆 SpaceX 狂掃 2,500 億美元晶片享破盤價？馬斯克親上火線闢謠：輝達訂價超嚴格",
+      "link": "https://finance.technews.tw/2026/12/29/musk-nvidia-no-special-discounts-spacex/",
+      "summary": "針對外媒爆料 SpaceX 採購輝達（Nvidia）AI 晶片享有破盤折扣與優先供貨特權，執行長馬斯克（Elo […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T08:10:36+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2025/10/14112703/elon-musk-gets-just-launched-nvidia-dgx-spark-300x160.jpg"
+    },
+    {
+      "title": "ChatGPT 解鎖 iOS 開發新體驗，直接在 iPhone 預覽 App 原型",
+      "link": "https://technews.tw/2026/12/29/you-can-now-build-and-preview-iphone-apps-from-your-iphone/",
+      "summary": "OpenAI 為 Codex Cloud 加入 iPhone、iPad App 的即時預覽功能，你可以在自己 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T07:59:34+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2025/06/17135505/solen-feyissa-Aj7cDaR6QXs-unsplash-300x200.jpg"
+    },
+    {
+      "title": "華爾街排隊發穩定幣，供給卻比年初少 8%：是沒人用，還是資金撤出加密市場？",
+      "link": "https://techorange.com/2026/12/29/stablecoins-2026-supply-shrinks-banks-move-in/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "summary": "2026 年，穩定幣一步步走進主流金融。監管機構趕在美國《GENIUS 法案》生效前，陸續定出法案底下的規則；Tether 推出瞄準美國市場的代幣，Circle 等加密業者取得聯邦層級的銀行執照核准，高盛、美國銀行、花旗領頭的 21 家金融機構，也計畫共同成立一家公司，在 2027 上半年發行美元穩定幣。然而，它們要進入的市場正在變小：根據數據網站 DefiLlama 的統計…",
+      "source": "TechOrange 科技報橘",
+      "published": "2026-12-29T07:58:59+00:00",
+      "image": "https://techorange.com/app/uploads/2026/12/ea886b1897026b37-720x481.jpg"
+    },
+    {
+      "title": "國科會領70家新創前進CES 2027 挑戰累計40億元國際訂單",
+      "link": "https://www.technice.com.tw/experience/gov/334532/",
+      "summary": "國科會臺灣科技新創基地（Taiwan Tech Arena，TTA）今（29）日舉辦CES 2027展前記者會，宣布將帶領70家台灣科技新創，攜手137家新創供應鏈業者進軍國際市場，挑戰十年累計逾40億元的國際訂單目標。此外，本屆共有5家TTA參展團隊獲得CES創新獎，其中縱藝科技更拿下最佳創新獎（Best of Innovation），成為台灣首家獲此殊榮的新創企業。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T07:47:30+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/照片1-1-1024x683.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "加百裕降低 3C 電池依賴，無人機、BBU 接棒成長",
+      "link": "https://technews.tw/2026/12/29/gateway-transforms-high-end-battery-market-non-3c-revenue-80-percent/",
+      "summary": "電池模組廠加百裕今（29 日）舉行法人說明會，總經理林才富表示，公司正逐步降低對傳統筆電電池業務的依賴，預估 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T07:43:25+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29152630/3323-300x144.png"
+    },
+    {
+      "title": "聯發科 ASIC IC 市場挑戰博通，台積電與愛德萬成最大受惠者",
+      "link": "https://technews.tw/2026/12/29/mediatek-challenges-broadcom-in-the-asic-ic-market/",
+      "summary": "根據 GAMCO Investors 旗下 Gabelli 全球科技領袖 ETF（GGTL）發布的 2026 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T07:40:49+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/05/07144512/Mediatek-1-300x200.jpg"
+    },
+    {
+      "title": "川普稱幾分鐘就能飛抵美國，古巴無人機威脅有多大？",
+      "link": "https://technews.tw/2026/12/29/how-big-of-a-threat-are-cuban-drones-to-the-usa/",
+      "summary": "美軍昨日凌晨攻擊古巴哈瓦那港海軍造船廠後，美國總統川普在佛羅里達州海湖莊園召開記者會，表示古巴的武裝無人機只要 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T07:22:37+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2026/12/29151911/Cuban-Drone-300x219.jpg"
+    },
+    {
+      "title": "中國營收占比最高近四成！美國出口管制升級，設備商客戶恐重新洗牌",
+      "link": "https://technews.tw/2026/12/29/us-china-equipment/",
+      "summary": "隨著美國通過《2026 年出口管制現代化法案》（Export Controls Modernization A […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T07:22:05+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2024/10/23114446/shutterstock_2500529435_FIRSTPIC-300x168.jpg"
+    },
+    {
+      "title": "中國索達數碼加入M43聯盟後首款鏡頭曝光，為松典品牌14-100mm F2.8-4.5高倍變焦鏡",
+      "link": "https://www.cool3c.com/article/255231",
+      "summary": "對外有著自有相機品牌松典SONGDIAN的中國深圳相機廠索達數碼於2026年2月宣布加入M43聯盟，並規劃以SONGDIAN品牌推出相機與提供代工服務；而在松典品牌創立20週年活動，松典首度展出加入M43聯盟後的產品，是一款14-100mm F2.8-4.5的高倍變焦鏡，等效達28-200mm F2.8-4.5，預計在2027年內推出。松典首款M43鏡頭▲松典首款M43鏡頭為…",
+      "source": "Cool3c",
+      "published": "2026-12-29T07:13:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/817dcf61-0f0c-4971-a0bd-3ac19ea3f189.webp"
+    },
+    {
+      "title": "美消費強勁助攻 Visa 股價迎七年來最佳表現",
+      "link": "https://finance.technews.tw/2026/12/29/visa-shares-post-best-performance-in-seven-years/",
+      "summary": "全球支付巨頭 Visa 股價今年來強漲近三成，有望迎來 2019 年來最佳年度表現，分析師也看好 Visa 核 […]",
+      "source": "TechNews 科技新報",
+      "published": "2026-12-29T07:10:25+00:00",
+      "image": "https://img.technews.tw/wp-content/uploads/2025/06/06125955/cardmapr-nl-0hs_mYB9KRc-unsplash-300x201.jpg"
+    },
+    {
+      "title": "Intel Xe4架構仍會推出獨立顯示卡，但恐怕難有消費級產品",
+      "link": "https://www.cool3c.com/article/255230",
+      "summary": "Intel以Xe架構進軍GPU領域迄今已經制定長期的戰略，同時也將Xe架構用於整合型內建顯示與獨立顯示卡領域，不過在Arc消費級獨立顯示卡產品遲遲未能有所起色，尤其自2025年底記憶體價格飆漲後，Intel將獨立顯示卡的資源聚焦在專業產品Arc Pro，並擴大基於Battlemage的Arc Pro產品線；知名爆料者Jaykihn再度指稱，Intel除了跳過消費級的Xe3P(…",
+      "source": "Cool3c",
+      "published": "2026-12-29T07:09:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/54836cc3-baf6-4be3-9d34-d0f287b3cb6a.webp"
+    },
+    {
+      "title": "7-ELEVEN又賣起日本雜貨！無印良品傳撤櫃後，這次找上LOFT打什麼算盤？",
+      "link": "https://www.bnext.com.tw/article/93696/7-eleven-loft-select-10-stores",
+      "summary": "7-ELEVEN繼高雄夢時代門市後，再於全台10家門市推出日本LOFT雜貨專區。7-ELEVEN為何再度引進日本雜貨品牌？",
+      "source": "數位時代 BNext",
+      "published": "2026-12-29T07:04:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/2aju-1798527876.jpg?w=1200&output=webp"
+    },
+    {
+      "title": "2027租金補貼元旦開放！月薪多少能領、每月補多少？各縣市門檻、金額一表查",
+      "link": "https://www.bnext.com.tw/article/93389/rent-subsidy-2027-same-address-limit",
+      "summary": "2027年租金補貼1月1日上午9點開放申請，計畫補貼74萬戶。整理租屋補助新制、所得門檻、補貼金額試算、線上申請及進度查詢，符合條件的舊戶免重新申請。",
+      "source": "數位時代 BNext",
+      "published": "2026-12-29T07:00:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2023-03/img-1679910347-68604.jpg?w=1200&output=webp"
+    },
+    {
+      "title": "雲端業者 2027 資本支出估破兆美元，中研院：美國出口管制恐讓部分 AI 伺服器訂單延後",
+      "link": "https://techorange.com/2026/12/29/academia-sinica-2027-economic-outlook/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "summary": "中央研究院（中研院）經濟所 12 月 29 日發表預測，2027 年台灣經濟成長率為 7.16%。這個數字低於 2026 年預估的 13.62%，但在高基期之下，仍屬高成長。中研院副院長彭信坤開場時提醒，經濟不能只看成長數字，更需深究其結構變化。把預測攤開來看，雲端業者的投資還在擴大，台灣供應鏈面臨的處境卻開始分歧。在中研院的評估中，ASIC 設計服務可能受惠於美國出口管制…",
+      "source": "TechOrange 科技報橘",
+      "published": "2026-12-29T06:43:02+00:00",
+      "image": "https://techorange.com/app/uploads/2026/12/e94ef6c44c13db6c-720x540.jpg"
+    },
+    {
+      "title": "Claude 桌面版藏加密模組檢查電腦資安設定，Anthropic 移除並承認程式碼超出測試所需",
+      "link": "https://techorange.com/2026/12/29/claude-desktop-umber-finch-device-check/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "summary": "化名 WJZ_P 的開發者 12/25 拆解 Claude 桌面版（Claude Desktop）的 Windows 版，發現一個要等使用者登入、伺服器發下金鑰才會解開的加密模組 umber-finch.bin。依他公開的調查報告，這個模組在離線測試中產出 136 個欄位的報告，範圍涵蓋硬體識別碼與資安設定。他實際攔截到的那一次，伺服器列出 26 項檢查，客戶端則送回 20…",
+      "source": "TechOrange 科技報橘",
+      "published": "2026-12-29T06:31:00+00:00",
+      "image": "https://techorange.com/app/uploads/2026/12/d349561f33c50ed5-720x486.jpg"
+    },
+    {
+      "title": "Sony Store大巨蛋直營店限定化身1000X系列十周年紀念展，Sony's Official Goods官方周邊同步登台",
+      "link": "https://www.cool3c.com/article/255228",
+      "summary": "Sony於慶祝品牌創立70週年的2016年推出MDR-1000X，集結Sony於物理聲學、數位電子技術的大成，也開啟1000X系列的篇章；隨著Sony於2026年創立80週年，Sony亦打造1000X系列首款奢華版本1000X The Collexion紀念1000X系列邁入十年；台灣Sony宣布繼「80週年限定集點活動」後，Sony Store大巨蛋直營店至2027年3月3…",
+      "source": "Cool3c",
+      "published": "2026-12-29T06:26:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/394a9563-922e-4634-a024-fbebf25fafdd.webp"
+    },
+    {
+      "title": "HTC於誠品生活南西打造VIVEE麻吉快閃店，體驗隨身AI夥伴、3款毛毛動物造型限量登場",
+      "link": "https://www.cool3c.com/article/255226",
+      "summary": "HTC於2026年12月在台推出首款主打隨身陪伴的AI夥伴VIVEE，為了讓民眾可以體驗VIVEE的樂趣及魅力，自2026年12月31日至2027年2月28日於台北中山商圈成品生活南西打造「VIVEE麻吉快閃店」，除了可親手把玩可愛的Vivee以外，於開幕當日消費前50名能享1元加購經典款VIVEE Suit，同時自開幕當日起將連續三週推出3款限量毛毛動物造型新衣。快閃店推四…",
+      "source": "Cool3c",
+      "published": "2026-12-29T05:33:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/1fb45245-bdd3-442e-8b32-ea3c09509ad1.webp"
+    },
+    {
+      "title": "Insta360 X6標準套裝折1000元 可拍攝8K全景影片、內建47GB容量、最長140分鐘續航力",
+      "link": "https://www.cool3c.com/article/255225",
+      "summary": "如果想要紀錄風景或是戶外運動過程，全景相機可能比一般相機更適合，因為它可以透過魚眼鏡頭捕捉到較全面的視角，也較不會因為視角侷限而漏掉重要鏡頭。其中，Insta360 X6是該品牌今年推出的最新機種，可拍攝50FPS的8K全景影片，且在拍攝30FPS的8K全景影片時，可支援最長140分鐘續航力，不會一下就沒電。此外，這款相機內建47GB容量，可以避免忘記帶記憶卡就無法拍攝的情況…",
+      "source": "Cool3c",
+      "published": "2026-12-29T05:19:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/51faa13e-e43a-4893-b8db-f6fed6e8da9a.webp"
+    },
+    {
+      "title": "Tesla 2026 年交車量可望重返成長，能否改寫 2023 年紀錄看第四季",
+      "link": "https://www.inside.com.tw/article/43282-tesla-q4-2026-deliveries-483900-record",
+      "summary": "Tesla 2026 年交車量能否刷新紀錄，繫於第四季。即便超越 2023 年高點，亦僅重返三年前水準，其成長已落後全球電動車市場擴張。",
+      "source": "INSIDE 硬塞的網路趨勢觀察",
+      "published": "2026-12-29T05:10:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/8cb81b69-8593-43df-aaeb-815927accf6a.webp"
+    },
+    {
+      "title": "網紅行銷預算增加，中等創作者收入卻減半，平台吃掉預算的危機",
+      "link": "https://www.inside.com.tw/article/43279-influencers-downturn-the-cut-mid-tier-creators-brand-budgets-platforms-meta-tiktok",
+      "summary": "The Cut 專題指出多數網紅的財務前景急轉直下，品牌的網紅行銷預算仍在增加，但更多錢流向 Meta 與 TikTok 等平台，追蹤人數 10 萬到 50 萬的中腰部創作者受衝擊最大。",
+      "source": "INSIDE 硬塞的網路趨勢觀察",
+      "published": "2026-12-29T05:07:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/social/cabinet/2023/05/dbb5866e-7ab9-4133-be3f-7d2bcfa9dd86.jpg"
+    },
+    {
+      "title": "韓國半導體出口占比 2027 年估破五成！AI 記憶體需求強勁，經濟過度依賴成隱憂",
+      "link": "https://www.inside.com.tw/article/43280-south-korea-semiconductor-exports-2027-ai-memory-boom",
+      "summary": "韓國官方智庫產業研究院預估，2027 年韓國出口總額將年增 14.1%，其中半導體出口占整體比重進一步攀升至 50.7%。",
+      "source": "INSIDE 硬塞的網路趨勢觀察",
+      "published": "2026-12-29T03:59:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/dc395fc6-c725-4c96-ac81-32ae225e5a54.webp"
+    },
+    {
+      "title": "OpenAI、Anthropic 遭前員工爆料放寬 AI 安全審查標準！美國 4 州提告要求獨立審查",
+      "link": "https://www.inside.com.tw/article/43281-four-us-states-sue-openai-anthropic-over-ai-safety-standards",
+      "summary": "對此，OpenAI 與 Anthropic 均否認相關指控，強調公司並未忽視安全風險，也沒有為趕進度而倉促推出模型。",
+      "source": "INSIDE 硬塞的網路趨勢觀察",
+      "published": "2026-12-29T03:58:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/10/c03bbd01-5841-45a6-8092-c0e90a9e5bb8.webp"
+    },
+    {
+      "title": "少堆 4 層，就能多做五成 HBM？SK 海力士提前量產 HBM4E 背後的供需算盤",
+      "link": "https://www.inside.com.tw/article/43277-sk-hynix-8-layer-hbm4e-ai-memory-supply",
+      "summary": "AI 晶片對記憶體的需求持續成長，SK 海力士卻優先量產容量少了三分之一的 8 層 HBM4E。減少堆疊層數，雖然有助於緩解供應壓力，每單位容量的價格卻可能更高。從 AI 推論的記憶體需求，到三星與 SK 海力士的市占競爭，帶你看懂這場記憶體規格調整背後的成本與效能考量。",
+      "source": "INSIDE 硬塞的網路趨勢觀察",
+      "published": "2026-12-29T03:32:00+00:00",
+      "image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/dac9a340-eab5-4377-af52-f97bf0e8832e.webp"
+    },
+    {
+      "title": "八方雲集德州賣鍋貼「一顆28元」不夠賺？美國前三季賠掉近億，為何還敢加速展店？",
+      "link": "https://www.bnext.com.tw/article/93693/bafang-yunji-us-revenue-loss-texas-factory",
+      "summary": "八方雲集美國前三季營收6.8億元、年增52%，虧損卻擴大至9,410萬元。德州鍋貼一顆賣28元，為何仍賠錢？2027年還要再開8家店，背後打什麼算盤？",
+      "source": "數位時代 BNext",
+      "published": "2026-12-29T03:31:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/dggn-1798514622.png?w=1200&output=webp"
+    },
+    {
+      "title": "AI時代 飯店資安盤點先問五件事",
+      "link": "https://www.technice.com.tw/techmanage/infosecurity/334519/",
+      "summary": "數發部資安署指出，生成式AI讓駭客攻擊更快、更精準。釣魚郵件、惡意網站與系統漏洞，都是勒索軟體常見的入侵管道。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T03:19:47+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/科技島_金旭資訊_飯店資安盤點_圖02_資訊人員演練資料還原_AI生成_0.png",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "駭客也能開「一人公司」？奧義智慧防護60萬台電腦後，下一步保護AI員工｜Meet創業小聚",
+      "link": "https://www.bnext.com.tw/article/93592/2026-cycraft-information-security",
+      "summary": "AI大幅降低駭客攻擊門檻，奧義智慧接獲新客戶緊急求援案件增至去年同期5倍。面對攻防失衡的「資安海嘯」，企業如何重建防線？資安業又將迎來什麼新挑戰？",
+      "source": "Meet 創業小聚",
+      "published": "2026-12-29T03:15:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/t5uw-1797841561.jpg/w_2000,output_webp"
+    },
+    {
+      "title": "foodpanda收購案兩度破局、外送成本攀升！如何靠「有錢也吃不到」開拓新商機？",
+      "link": "https://www.bnext.com.tw/article/93691/foodpanda-exclusive-restaurant-collaborations",
+      "summary": "foodpanda歷經兩度收購破局、外送專法墊高成本，2026年下半年推出3波獨家合作，活動期間付費會員數年增30%，2027年目標推出6檔以上。",
+      "source": "數位時代 BNext",
+      "published": "2026-12-29T02:59:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-05dd9af89b03f1b8.jpg"
+    },
+    {
+      "title": "寶可夢集換式卡牌市場洗牌：「他」的銷量竟海放噴火龍達4倍",
+      "link": "https://www.technice.com.tw/techmanage/game/334513/",
+      "summary": "寶可夢集換式卡牌遊戲（Pokémon TCG）自 1996 年在日本問世以來，一直是全球收藏家與對戰玩家關注的焦點；不過最新市場數據顯示，過去長期被視為頂級收藏圖騰的噴火龍，在單卡交易量上已遭皮卡丘大幅超車。根據 CardWire 截至 2026 年 12 月統計的近 90 天數據，名稱含皮卡丘的卡牌累積 452,527 筆追蹤成交，對比噴火龍的 105,718 筆，差距約…",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T02:58:29+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/Gemini_Generated_Image_ebbd94b9753fb34d.jpeg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "川普擬擴大對中AI晶片禁令，中國如何反擊？《彭博》揭北京手握3張報復牌",
+      "link": "https://www.bnext.com.tw/article/93689/china-retaliation-us-ai-chip-ban-three-cards",
+      "summary": "美國國會通過法案，進一步限制中國取得AI晶片與半導體設備。《彭博》報導，北京可收緊稀土、鎖定美國AI基礎設施，並懲罰配合禁令的企業。",
+      "source": "數位時代 BNext",
+      "published": "2026-12-29T02:58:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2025-02/img-1739169675-11591.jpg"
+    },
+    {
+      "title": "古巴遭美軍空襲 油價短暫走高後回落",
+      "link": "https://www.technice.com.tw/technology/energy/334514/",
+      "summary": "儘管美國對古巴發動軍事打擊後，油價一度短暫飆升，但隨著投資人評估美國與伊朗透過外交途徑取得突破的可能性，加上中東地區持續傳出石油設施遇襲事件，國際油價週一仍小幅收低。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T02:57:15+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/03/61950927_1200.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "00929大換血！台積電、群聯入列，鴻海、廣達、緯創遭剔除，16進16出完整名單一次看",
+      "link": "https://www.bnext.com.tw/article/93690/00929-rebalance-tsmc-phison-added-foxconn-quanta-removed",
+      "summary": "00929追蹤指數大換血，台積電、群聯等16檔入列，鴻海、廣達、緯創等16檔遭剔除；00943也同步換股17檔。",
+      "source": "數位時代 BNext",
+      "published": "2026-12-29T02:53:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-09/rfwr-1788502454.png"
+    },
+    {
+      "title": "日本載板龍頭訂單排到2035年！台廠誰能接到外溢訂單？11檔ABF載板概念股一表看",
+      "link": "https://www.bnext.com.tw/article/93688/abf-substrate-concept-stocks-taiwan-2026",
+      "summary": "ABF載板是什麼？ABF概念股有哪些？從欣興、南電、景碩等載板廠，到上游材料及設備廠，11檔台股一表看，解析各家業者擴產進度及產業供需變化。",
+      "source": "數位時代 BNext",
+      "published": "2026-12-29T02:39:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-a87721daa7172d6c.png?w=1200&output=webp"
+    },
+    {
+      "title": "小資族快看！中國Tecno 平價新機 POP 20C 低調上市 擁 120Hz 螢幕與大電量",
+      "link": "https://www.technice.com.tw/3c/334499/",
+      "summary": "中國智慧型手機品牌 Tecno（傳音）日前低調發表入門新機 POP 20C，近期已陸續於泰國、菲律賓與孟加拉等新興市場通路現身開賣。該機主打親民售價與實用規格，定價約 117 美元（折合新台幣約 3,870 元左右），為預算有限的消費者提供新選擇。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T02:35:49+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/1798511456720_0-side.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "只會下指令已不夠！企業徵才更重視求職者辨識AI錯誤能力",
+      "link": "https://www.technice.com.tw/issues/ai/334508/",
+      "summary": "你還只會對AI下指令嗎？科技執行長Paul Stokes在進行求職面試時，有一個特別想了解的問題：求職者如何發現人工智慧（AI）產生的錯誤，這位總部位於倫敦的AI資料整合公司Prevalent AI執行長暨共同創辦人認為，能夠質疑AI生成答案的能力，將成為區分優秀員工與頂尖員工的關鍵。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T02:35:24+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/12-16.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "英國企業掀辦公室養蜂風潮！蜂箱成職場新福利 舒壓又凝聚團隊",
+      "link": "https://www.technice.com.tw/work-place/334506/",
+      "summary": "英國職場福利吹起自然風！愈來愈多企業開始與專業養蜂業者合作，在辦公場所設置蜂箱，讓員工利用午休時間觀察蜜蜂，甚至親自參與養蜂活動。這股風潮從曼徹斯特延伸至米爾頓凱恩斯，企業希望藉由自然體驗，幫助員工暫時遠離螢幕與工作壓力，同時提升團隊凝聚力。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T02:33:14+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/13-17.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "AI助長駭客攻擊企業資安危機升溫 釣魚郵件仍是主要漏洞",
+      "link": "https://www.technice.com.tw/issues/ai/334503/",
+      "summary": "人工智慧（AI）正在大幅提升網路攻擊的效率，針對企業界的網路攻擊幾乎每天都在發生，從退休帳戶到生產線，甚至法國連鎖超市的冰箱，都可能因攻擊而停止運作。然而，儘管攻擊事件數量不斷增加，駭客使用的手法卻相當熟悉。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T02:07:23+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2023/03/101453281_fb-link.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "職場吹起「高調工作」風 員工積極刷存在感保飯碗",
+      "link": "https://www.technice.com.tw/work-place/334500/",
+      "summary": "在裁員陰影與就業市場不確定性升高之際，職場出現一股「高調工作」（Loud Working）風潮。從深夜寄送工作郵件、假日聯繫同事，到在團隊會議上主動分享工作成果，員工希望藉由提高曝光度，讓主管及同事看見自己的付出，降低被裁員的風險。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T02:03:59+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/12-18.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "內建功能不夠看？資深用戶力推這 5 款 Mac 神器＋1彩蛋成生產力必備",
+      "link": "https://www.technice.com.tw/3c/334494/",
+      "summary": "無論是首次入手 Mac 或升級至新款機型，初始軟體配置往往決定了日常工作效率。一名長期仰賴 macOS 處理多工任務的資深用戶近日分享其「新機開機必裝清單」，涵蓋時間追蹤、文字擴充、藍牙自動化、巨集腳本與寫作工具，並加碼點名開發輔助工具 Codex，為換機族提供一套實戰參考。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T01:50:23+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/Gemini_Generated_Image_93845b240adb28ad.jpeg",
+      "collection_scope": "technice-latest-v1"
+    },
+    {
+      "title": "2027年太空盛事接力登場！日全食最長達6分23秒 NASA登月任務備受矚目",
+      "link": "https://www.technice.com.tw/technology/space/334493/",
+      "summary": "2027年將是太空探索與天文觀測精彩的一年！根據美國科學新聞網站Phys.org刊載的美聯社（AP）報導，NASA規劃推動阿提米絲三號（Artemis III）任務，讓4名太空人進入地球軌道，測試商業太空公司研發的登月載具。此外，8月將出現橫跨歐洲與非洲的日全食，小行星也將近距離掠過地球，私人太空產業同樣有多項新計畫蓄勢待發。",
+      "source": "科技島 TechNice",
+      "published": "2026-12-29T01:42:40+00:00",
+      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/11-17.jpg",
+      "collection_scope": "technice-latest-v1"
+    },
     {
       "title": "拒簽 AI 晶片出口管制法案，川普私下警告國會：恐促中犯台、引爆第三次世界大戰",
       "link": "https://technews.tw/2026/12/29/trump-refuses-chip-control-act/",
@@ -44,10 +1029,10 @@
     {
       "title": "【醫療業是連網設施資安先行者】從採購合約到網路分段，醫院的經驗值得其他產業借鏡 | TechOrange 科技報橘",
       "link": "https://techorange.com/2026/12/29/healthcare-cyber-physical-security/",
-      "summary": "2024 年 6 月，倫敦病理實驗室 Synnovis 遭到勒索軟體攻擊，這家實驗室替倫敦東南部多家英國國民保健署（NHS）醫療機構處理血液檢驗。驗血用的關鍵系統一停，醫院就沒辦法正常完成檢驗，結果造成許多門診和手術只能延後；已經採集的檢體放太久，失去了檢驗價值，只能丟掉，病人還得回來重新抽血。NHS",
+      "summary": "2024 年 6 月，倫敦病理實驗室 Synnovis 遭到勒索軟體攻擊，這家實驗室替倫敦東南部多家英國國民保健署（NHS）醫療機構處理血液檢驗。驗血用的關鍵系統一停，醫院就沒辦法正常完成檢驗，結果造成許多門診和手術只能延後；已經採集的檢體放太久，失去了檢驗價值，只能丟掉，病人還得回來重新抽血。NHS 當時坦言影響會延續好幾個月。 倫敦那次受衝擊的還是醫院內的檢驗系統，但到了…",
       "source": "TechOrange 科技報橘",
       "published": "2026-12-29T01:08:11+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/605d1cc80298956b.jpg"
+      "image": "https://techorange.com/app/uploads/2026/12/605d1cc80298956b-720x540.jpg"
     },
     {
       "title": "科技業者看好海上資料中心，利用海洋再生能源降低成本",
@@ -63,7 +1048,7 @@
       "summary": "Netomi 推出 ADX Studio，運用 OpenAI 與 Anthropic 先進 AI 模型，解析消費者瀏覽行為，即時調整品牌網站或應用程式佈局，協助企業打造出「AI 自適應互動網站」。",
       "source": "TechOrange 科技報橘",
       "published": "2026-12-29T01:05:48+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/8b4ba4964b431bda.jpeg"
+      "image": "https://techorange.com/app/uploads/2026/12/8b4ba4964b431bda-720x405.jpeg"
     },
     {
       "title": "MiniMax 攜中國 4 家晶片設計軟體業者，強化 AI 驅動 EDA 工具",
@@ -357,20 +1342,20 @@
       "image": "https://bucket-image.inkmaginecms.com/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/e2b3bfa7-e719-485b-a6db-52dffe908f0e.jpg"
     },
     {
-      "title": "幫孩子開證券戶到存教育金：永豐金證券以親子帳戶、永豐銀行mma兒童帳戶打造富養生態圈",
-      "link": "https://www.bnext.com.tw/article/93675/sinotrade_202612",
-      "summary": "長期聚焦於全球、台灣與中國等地最新的科技、網路、創業、數位行銷等議題的動態及趨勢。受到企業領袖與新世代菁英的喜愛，更引領台灣社會對「新商業」的關注與討論。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-28T16:00:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-c1801c56f57200a8.jpg?w=900&output=webp"
-    },
-    {
       "title": "從企業二代接班到醫療AI創業！台大EiMBA如何陪伴經營者找到創新與成長的新方向？",
       "link": "https://www.bnext.com.tw/article/93678/EiMBA_promotion",
       "summary": "從企業二代接班到醫療AI創業，兩位不同專業背景的經營者，如何透過台大EiMBA「行動、跨域、國際」三大辦學精神，探索企業創新的新方向？",
       "source": "數位時代 BNext",
       "published": "2026-12-28T16:00:00+00:00",
       "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/ymqb-1798432617.jpg?w=1200&output=webp"
+    },
+    {
+      "title": "幫孩子開證券戶到存教育金：永豐金證券以親子帳戶、永豐銀行mma兒童帳戶打造富養生態圈",
+      "link": "https://www.bnext.com.tw/article/93675/sinotrade_202612",
+      "summary": "長期聚焦於全球、台灣與中國等地最新的科技、網路、創業、數位行銷等議題的動態及趨勢。受到企業領袖與新世代菁英的喜愛，更引領台灣社會對「新商業」的關注與討論。",
+      "source": "數位時代 BNext",
+      "published": "2026-12-28T16:00:00+00:00",
+      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-c1801c56f57200a8.jpg?w=900&output=webp"
     },
     {
       "title": "NASA 送上宇宙聖誕禮物，四張星雲影像化身聖誕樹、馴鹿、冰柱與雪天使",
@@ -5687,1045 +6672,6 @@
       "source": "數位時代 BNext",
       "published": "2026-12-22T16:00:00+00:00",
       "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-9f23e98cb5d67d5f.jpg?w=900&output=webp"
-    },
-    {
-      "title": "Google 推出 Antigravity 手機版，iOS 與 Android 可管理 AI 代理，Remote Agents 同步開放",
-      "link": "https://www.inside.com.tw/article/43230-google-antigravity-mobile-app-android-ios-remote-agents-remote-control-push-approval",
-      "summary": "Google 12 月 21 日推出 Antigravity 原生 App，可在 Android 與 iOS 裝置上追蹤、指揮 AI 代理並核准變更，也能遠端控制桌機與 Googlebook。雲端 Remote Agents 同步開放，不必開著電腦也能跑任務。",
-      "source": "INSIDE 硬塞的網路趨勢觀察",
-      "published": "2026-12-22T13:01:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/social/cabinet/files/consoles/1/teams/1/2022/10/oG8JZ62szqjQzpiK8UD63mtCsTNXZOAENz7WVIZj.jpg"
-    },
-    {
-      "title": "美國會通過晶片出口管制法案，經部：台廠將與客戶遵守法規",
-      "link": "https://finance.technews.tw/2026/12/22/us-chip-export-control-bill-taiwan-manufacturers-comply/?utm_source=flipboard&utm_content=other",
-      "summary": "美國參眾兩院通過晶片出口管制法案，對此經濟部今天表示，台廠在全球高階 AI 晶片供應鏈，主要提供代工服務，是依據客戶的設計及需求進行生產，不直接參與產品的後續銷售，台廠將會與客戶共同遵守相關出口管制法令，經濟部也將持續掌握政策動向，適時提供法遵輔導及協助。 外媒報導，攸關AI研發所需半導體晶片的出口管 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T11:54:04+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2024/08/09101845/igor-omilaev-eGGFZ5X2LnA-unsplash.jpg"
-    },
-    {
-      "title": "日本南鳥島稀土開發新計畫曝光，力拚 2031 年度商業化生產",
-      "link": "https://technews.tw/2026/12/22/japan-targets-commercial-rare-earth-production-by-fiscal-2031/?utm_source=flipboard&utm_content=other",
-      "summary": "日本政府積極推動南鳥島周邊海域的稀土開發，下一階段計畫細節曝光。政府將從明年度起展開為期五年的新計畫，利用專用船從水深約 6,000 公尺的海底大量採集稀土泥，在海上完成脫水處理後，再運往陸上精煉，力拚 2031 年度開始商業化生產。 每杯咖啡 65 元 總金額共新臺幣 0 元 關鍵字: 南鳥島 , 日本 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T11:53:39+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/01/12120810/JAMSTEC_Earth-deep-exploration-ship_chikyu.jpg"
-    },
-    {
-      "title": "美法官駁回 PS5 漲價集體訴訟：明碼標價無誤導，Sony 免退還關稅價差",
-      "link": "https://ccc.technews.tw/2026/12/22/us-judge-dismisses-ps5-price-hike-class-action-refund/?utm_source=flipboard&utm_content=other",
-      "summary": "美國加州聯邦法官近日裁定，購買 PlayStation 5（PS5）時因關稅因素承擔較高售價的消費者，無權要求 Sony 將日後從美國政府取得的關稅退款回饋給買家。這起集體訴訟在訴狀中原本主張，Sony 先把關稅成本轉嫁給消費者，事後又能向政府申請退稅，形同「兩頭受益」。 根據法院裁定文件，法官認為原 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T11:53:38+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2025/04/15103221/triyansh-gill-DYDIF2OuavM-unsplash.jpg"
-    },
-    {
-      "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
-      "link": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/?utm_source=flipboard&utm_content=other",
-      "summary": "路透 22 日引述知情人士報導，英特爾（Intel）已在中國市場取得重大人工智慧（AI）晶片採購承諾。字節跳動、阿里巴巴與騰訊等科技大廠據傳已同意，合計採購超過 200 萬顆英特爾新款 Crescent Island AI 晶片。 消息人士指出，若依英特爾向客戶報出的價格換算，這批承諾的潛在價值約落在 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T11:53:38+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2025/04/30145930/shutterstock_2453735223-2.jpg"
-    },
-    {
-      "title": "美晶片管制從直接出口延伸海外，中企所受衝擊一次看",
-      "link": "https://technews.tw/2026/12/22/us-chip-controls-extend-overseas-impact-chinese-enterprises/?utm_source=flipboard&utm_content=other",
-      "summary": "中國企業也可能取得算力較低的美國晶片。不過，消息人士指出，輝達已暫停向中國出貨多款依現行美國規定獲准出口的產品，包括L20、RTX Pro 5000與RTX Pro 6000D。輝達也取消原定RTX Pro 5500的測試性出貨。 路透社10月報導，阿里巴巴、字節跳動與騰訊已訂購超過300萬張RTX …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T11:52:42+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2023/01/25101300/businessman-g29af99482_1280.jpg"
-    },
-    {
-      "title": "Google AI 搜尋衝擊廣告金雞母，擬測試對話式新廣告",
-      "link": "https://technews.tw/2026/12/22/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business/?utm_source=flipboard&utm_content=other",
-      "summary": "Google 把搜尋引擎改造成 AI 答案產生器，以對抗 ChatGPT，卻也動搖自家最賺錢的廣告生意。《華爾街日報》報導，Google 正規劃名為「Intentional Discovery」的新廣告產品，希望使用者愈來愈少點擊連結之際，從 AI 搜尋找到新營收來源。 WSJ 取得 Google 簡 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T11:52:42+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/05/20042300/Google-Adds-Advanced-AI-Model-Features-to-Search-1.jpg"
-    },
-    {
-      "title": "Sony計畫賣出港區Sony City總部大樓建物，但仍將繼續承租使用作為總部",
-      "link": "https://www.cool3c.com/article/255072",
-      "summary": "根據日本新聞報導，Sony金融集團旗下子公司Sony生命保險計畫將Sony集團總部大樓「Sony City」賣出，目前買家還未揭露，不過Sony生命保險已先賦予潛在買家優先協商權；此收購交易預計在2027年2月達成協議、2028年3月完成交易，成交價預估為2,700億日幣，Sony仍在建物產權易主後仍將繼續使用Sony City。因應利率上升增強財務能力▲Sony生命保險雖計…",
-      "source": "Cool3c",
-      "published": "2026-12-22T11:44:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/d698512b-7591-42c6-845a-7b78d4e8783d.webp"
-    },
-    {
-      "title": "美法官駁回 PS5 漲價集體訴訟：明碼標價無誤導，Sony 免退還關稅價差",
-      "link": "https://ccc.technews.tw/2026/12/22/us-judge-dismisses-ps5-price-hike-class-action-refund/",
-      "summary": "美國加州聯邦法官近日裁定，購買 PlayStation 5（PS5）時因關稅因素承擔較高售價的消費者，無權要求 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T11:20:13+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2025/04/15103221/triyansh-gill-DYDIF2OuavM-unsplash-300x169.jpg"
-    },
-    {
-      "title": "日本南鳥島稀土開發新計畫曝光，力拚 2031 年度商業化生產",
-      "link": "https://technews.tw/2026/12/22/japan-targets-commercial-rare-earth-production-by-fiscal-2031/",
-      "summary": "日本政府積極推動南鳥島周邊海域的稀土開發，下一階段計畫細節曝光。政府將從明年度起展開為期五年的新計畫，利用專用 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T11:10:28+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/01/12120810/JAMSTEC_Earth-deep-exploration-ship_chikyu.jpg"
-    },
-    {
-      "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
-      "link": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
-      "summary": "路透 22 日引述知情人士報導，英特爾（Intel）已在中國市場取得重大人工智慧（AI）晶片採購承諾。字節跳動 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T11:00:44+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2025/04/30145930/shutterstock_2453735223-2-300x184.jpg"
-    },
-    {
-      "title": "美晶片管制從直接出口延伸海外，中企所受衝擊一次看",
-      "link": "https://technews.tw/2026/12/22/us-chip-controls-extend-overseas-impact-chinese-enterprises/",
-      "summary": "美國國會通過嚴格的晶片出口管制法案，新法案旨在提高阿里巴巴、騰訊與字節跳動等中國科技巨擘取得美國先進人工智慧（ […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T10:50:59+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2023/01/25101300/businessman-g29af99482_1280.jpg"
-    },
-    {
-      "title": "美國會通過晶片出口管制法案，經部：台廠將與客戶遵守法規",
-      "link": "https://finance.technews.tw/2026/12/22/us-chip-export-control-bill-taiwan-manufacturers-comply/",
-      "summary": "美國參眾兩院通過晶片出口管制法案，對此經濟部今天表示，台廠在全球高階 AI 晶片供應鏈，主要提供代工服務，是依 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T10:40:40+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2024/08/09101845/igor-omilaev-eGGFZ5X2LnA-unsplash-300x189.jpg"
-    },
-    {
-      "title": "揮汗有禮中獎號碼公布！500元運動幣查詢、領取時間，2027新制每週任務一次看",
-      "link": "https://www.bnext.com.tw/article/93615/sweat-rewards-sports-voucher-winning-numbers-2027",
-      "summary": "揮汗有禮500元運動幣中獎號碼出爐，整理查詢網址、領取時間與期限，以及2027年每週任務領50元運動幣新制。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T10:32:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-96ddeb00097cbb1f.png?w=1200&output=webp"
-    },
-    {
-      "title": "美通過晶片出口管制法案，日本憂損害各國自主決定權",
-      "link": "https://technews.tw/2026/12/22/us-chip-export-control-bill-japan-fears-national-autonomy/",
-      "summary": "日本經濟產業大臣赤澤亮正今天表示，美國為進一步限制中國獲取人工智慧（AI）晶片和尖端設備而推出的新措施，可能損 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T10:30:51+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2024/01/05093814/romeo-a-Z8jc-XNTrGg-unsplash.jpg"
-    },
-    {
-      "title": "11 月外銷訂單 1,309 億美元創高，累計前 11 月破 1 兆美元大關",
-      "link": "https://finance.technews.tw/2026/12/22/november-export-orders-exceed-130-9-billion-dollars/",
-      "summary": "人工智慧（AI）需求續強，經濟部今天公布 11 月外銷訂單為 1,309.8 億美元，創歷年單月新高，年增 7 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T10:20:32+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2022/01/07165322/shutterstock_1801554304-300x200.jpg"
-    },
-    {
-      "title": "美國會通過晶片管制法案 中：若一意孤行必反制",
-      "link": "https://technews.tw/2026/12/22/us-congress-chip-control-bill-china-countermeasures/?utm_source=flipboard&utm_content=other",
-      "summary": "美東時間 2026 年 12 月 21 日，美國國會審議通過《2026 年出口管制現代化法案》，涵蓋先前《硬體技術控制多邊協同法案》(MATCH法案)、《人工智慧（AI）監管法案》、《晶片安全法案》、《阻止美國人工智慧被竊取法案》及《2018 年出口管制改革法》修訂法案等內容。對此，中國商務部新聞發 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:13:38+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/10/27112841/Donald-Trump-Xi-Jinping.jpg"
-    },
-    {
-      "title": "歐盟「歐洲製造」談判觸礁，現代、起亞歐洲廠電動車補助資格懸而未決",
-      "link": "https://finance.technews.tw/2026/12/22/eu-made-in-europe-talks-stall-prolonging-uncertainty-for-korean-carmakers/?utm_source=flipboard&utm_content=other",
-      "summary": "歐盟成員國未能在今年底前就韓國、日本汽車零組件是否計入「歐洲製造」比重達成共識，談判將延至 2027 年 1 月。現代汽車與起亞的捷克、斯洛伐克廠能否取得補助仍是未知數，韓國電池廠也面臨更嚴格的本土採購要求。 歐盟 27 個成員國大使 21 日在布魯塞爾開會，仍未就《工業加速法》（Industrial …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:12:04+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2018/12/20154513/shutterstock_766206931.jpg"
-    },
-    {
-      "title": "三星 2027 年全面導入代理式 AI，串聯 4.8 億 SmartThings 用戶橫跨電視、家電與手機",
-      "link": "https://infosecu.technews.tw/2026/12/22/samsung-agentic-ai-2027-smartthings/?utm_source=flipboard&utm_content=other",
-      "summary": "三星電子（Samsung Electronics）於 22 日宣布，計畫自 2027 年起將代理式 AI（Agentic AI）擴及裝置體驗（DX）部門的整個產品線，涵蓋電視、家電與智慧型手機。三星電子社長暨 DX 部門負責人盧泰文（Roh Tae-moon）同日在三星新聞室發表專文說明這項策略。代 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:12:03+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/01/07104757/shutterstock_2570786399.jpg"
-    },
-    {
-      "title": "牧德通過 AMD 相關設備認證，訂單滿載、交期延至 8 個月",
-      "link": "https://technews.tw/2026/12/22/maketech-amd-equipment-certification-orders-full-delivery-8-months/?utm_source=flipboard&utm_content=other",
-      "summary": "檢測設備大廠牧德加速拓展半導體市場，目前已通過日月光集團內 AMD 相關產品的檢測設備認證。牧德執行長陳復生今（22）日於法人說明會表示，受惠於半導體、載板及光模組檢測設備需求強勁，2027 年將迎來快速成長，單月營收也將很快突破 5 億元。 陳復生指出，今年半導體及載板合計營收占比不到 10%，但在 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:11:44+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/04/22190632/3563.jpg"
-    },
-    {
-      "title": "AI 晶片大型化帶動抗翹曲需求，山太士平衡膜 2027 年迎放量契機",
-      "link": "https://finance.technews.tw/2026/12/22/httpstranslate-google-comslzh-twtlentextamc%E7%9A%84%E5%B9%B3%E8%A1%A1%E8%86%9C-2027-%E5%B9%B4%E8%BF%8E%E6%94%BE%E9%87%8F%E5%A5%91%E6%A9%9Foptranslatetextamcs-bipolar-membr/?utm_source=flipboard&utm_content=other",
-      "summary": "TechNews 科技新報 隨著AI晶片與先進封裝技術快速演進，晶片尺寸（Die Size）持續放大，翹曲控制（Warpage Control）已成為半導體封裝製程的重要課題。山太士董事長吳學宗表示，公司投入研發六年的「抗翹曲平衡膜」（Balance Film），已於2026年11月正式出貨予南部封測 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:11:44+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/22170645/%E5%B1%B1%E5%A4%AA%E5%A3%AB-%E5%90%B3%E5%AD%B8%E5%AE%97.jpg"
-    },
-    {
-      "title": "耶誕樹買氣不佳 顯示美消費者支出轉趨謹慎",
-      "link": "https://finance.technews.tw/2026/12/22/christmas-tree-sales-us-consumer-spending-cautious/?utm_source=flipboard&utm_content=other",
-      "summary": "CNBC報導，券商Wolfe Research針對紐約市耶誕樹商販進行的調查顯示，73%受訪商販預期今年銷售將持平或下滑，55%認為需求較去年疲弱，部分商販已願意降價求售，擔憂庫存無法全數售出。 Wolfe Research分析師哈努斯（Spencer Hanus）指出，部分消費者須等到下次發薪才能購 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:11:05+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2025/12/16161724/christmas-tree-1081317_1280.jpg"
-    },
-    {
-      "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
-      "link": "https://technews.tw/2026/12/22/ft-china-summons-chipmakers-assess-us-export-controls/",
-      "summary": "英國金融時報引述兩名知情人士報導，中國國家發展和改革委員會上週召集國內兩大存儲晶片製造商，評估美國針對晶片設備 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T10:10:59+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2022/11/10101542/shutterstock_2171952485.jpg"
-    },
-    {
-      "title": "11 月外銷訂單 1,309 億美元創高，累計前 11 月破 1 兆美元大關",
-      "link": "https://finance.technews.tw/2026/12/22/november-export-orders-exceed-130-9-billion-dollars/?utm_source=flipboard&utm_content=other",
-      "summary": "人工智慧（AI）需求續強，經濟部今天公布 11 月外銷訂單為 1,309.8 億美元，創歷年單月新高，年增 79.4%，連 22 紅。累計今年前 11 月外銷訂單為 1 兆 740 億美元，寫下歷年同期新高，年增 60.9%。",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:10:53+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2022/01/07165322/shutterstock_1801554304.jpg"
-    },
-    {
-      "title": "美企「國安許可大軍」浮上檯面，黃仁勳案例突顯科技高層資安與合法風險",
-      "link": "https://technews.tw/2026/12/22/us-ai-national-security-crisis/?utm_source=flipboard&utm_content=other",
-      "summary": "報導指出，包括洛克希德·馬丁（Lockheed Martin）、杜克能源（Duke Energy）與 Anthropic 等企業，皆有部分主管與員工因職務需要接觸機密資料。這類身分不僅意味著必須接受更嚴格的背景審查，也讓相關人士更容易成為外國勢力滲透、招募或網路攻擊的目標；同時，他們手中掌握的商業機 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:10:52+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2025/12/10142128/steven-abraham-BdgWxoO-jbc-unsplash.jpg"
-    },
-    {
-      "title": "美通過晶片出口管制法案，日本憂損害各國自主決定權",
-      "link": "https://technews.tw/2026/12/22/us-chip-export-control-bill-japan-fears-national-autonomy/?utm_source=flipboard&utm_content=other",
-      "summary": "彭博（Bloomberg News）報導，美國國會昨天通過3項加強相關限制的法案，其中包括「硬體技術管制多邊協調法案」（MATCH Act）。 該法將限制日本晶片設備製造商「東京威力科創」（Tokyo Electron）、荷蘭晶片設備大廠「艾司摩爾」（ASML）等公司向中國買家出售的設備種類。 美國國會 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:10:22+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2024/01/05093814/romeo-a-Z8jc-XNTrGg-unsplash.jpg"
-    },
-    {
-      "title": "美國 MATCH 法案上膛，ASML 重申 2027 年 DUV 擴產 30%，2028 年產能布局不變",
-      "link": "https://finance.technews.tw/2026/12/22/asml-reaffirms-30-duv-capacity-expansion-by-2027/?utm_source=flipboard&utm_content=other",
-      "summary": "ASML 於 12 月 22 日發布官方聲明，表示已注意到美國國會針對《MATCH 法案》（MATCH Act）的投票進展，目前正評估法案內容及其對客戶可能造成的影響。不過，ASML 強調，國會投票本身並不會立即改變公司的營運狀況。 MATCH 法案短期不影響 ASML 營運，擴產計畫維持不變 針對法案 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:10:22+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/01/06154209/shutterstock_2457262219.jpg"
-    },
-    {
-      "title": "亞馬遜結盟 AI 新創 Instinct 掌控 AI 購物主導權",
-      "link": "https://technews.tw/2026/12/22/amazon-partners-ai-startup-instinct-control-ai-shopping/?utm_source=flipboard&utm_content=other",
-      "summary": "電商巨頭亞馬遜（Amazon）宣布與 AI 新創公司 Instinct 合作，將旗下 AI 購物助理整合至第三方 AI 代理服務，以拓展購物流量，同時將交易及客戶關係掌握在自己手中，因應 OpenAI、Meta 在 AI 購物領域的競爭。 巴隆週刊報導，亞馬遜21日宣布將旗下AI購物助理Alexa f …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:10:22+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/22171746/Amazon-and-Instinct-partner-to-make-agentic-shopping-easier.jpg"
-    },
-    {
-      "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
-      "link": "https://technews.tw/2026/12/22/ft-china-summons-chipmakers-assess-us-export-controls/?utm_source=flipboard&utm_content=other",
-      "summary": "這項立法整合了三項法案，分別為「晶片安全法案」（CHIP Security Act）、「人工智慧看守法案」（AI Overwatch Act）及「硬體技術管制多邊協調法案」（MATCH Act）。 每杯咖啡 65 元 總金額共新臺幣 0 元 關鍵字: AI 晶片 , DUV , 中國 , 晶片出口管制",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:09:41+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2022/11/10101542/shutterstock_2171952485.jpg"
-    },
-    {
-      "title": "一口氣飛了 1,408 公里，美海軍 MQ-25A 無人加油機完成首次轉場",
-      "link": "https://technews.tw/2026/12/22/boeings-mq-25a-completed-1408km-flight/?utm_source=flipboard&utm_content=other",
-      "summary": "美國海軍昨日宣布，由波音開發的 MQ-25A「刺鰩」（Stingray）艦載無人加油機，20 日從伊利諾州波音廠區直飛馬里蘭州，花了 3 小時 10 分鐘完成首次轉場飛行，預計明年春季登上航空母艦進行海上測試。 負責操控 MQ-25 的海軍飛官，全程都在目的地帕圖森河海軍航空站（NAS Patuxen …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T10:09:41+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/22173805/MQ-25_refuels_F-35C.jpg"
-    },
-    {
-      "title": "Google AI 搜尋衝擊廣告金雞母，擬測試對話式新廣告",
-      "link": "https://technews.tw/2026/12/22/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business/",
-      "summary": "Google 把搜尋引擎改造成 AI 答案產生器，以對抗 ChatGPT，卻也動搖自家最賺錢的廣告生意。《華爾 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T10:00:42+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/05/20042300/Google-Adds-Advanced-AI-Model-Features-to-Search-1-300x169.jpg"
-    },
-    {
-      "title": "越南電力公司EVN加碼投資 明年預計投入56億美元",
-      "link": "https://www.technice.com.tw/technology/energy/334101/",
-      "summary": "越南政府表示，為因應持續增加的電力需求，越南國營電力公司EVN計畫在2027年將投資金額提高6.5%，達到146.6兆越盾（約56億美元）。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T09:56:07+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2023/04/智慧電網_smart-grid_127333408_fb-link_normal_none.jpg",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "亞馬遜結盟 AI 新創 Instinct 掌控 AI 購物主導權",
-      "link": "https://technews.tw/2026/12/22/amazon-partners-ai-startup-instinct-control-ai-shopping/",
-      "summary": "電商巨頭亞馬遜（Amazon）宣布與 AI 新創公司 Instinct 合作，將旗下 AI 購物助理整合至第三 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T09:50:12+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/22171746/Amazon-and-Instinct-partner-to-make-agentic-shopping-easier.jpg"
-    },
-    {
-      "title": "美國國會 331 比 0 通過晶片出口管制法案包，Blackwell 禁售中國、設備與走私一併收緊，等川普簽署",
-      "link": "https://www.inside.com.tw/article/43235-us-congress-331-0-chip-export-control-package-blackwell-match-act-chip-security-act-trump-signature",
-      "summary": "美國眾議院 12 月 21 日以 331 比 0 通過晶片出口管制法案包，參議院前一天已無異議通過，送交川普簽署。法案涵蓋 AI 晶片出口許可、晶片安全機制與製造設備管制，白宮尚未表態。",
-      "source": "INSIDE 硬塞的網路趨勢觀察",
-      "published": "2026-12-22T09:50:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/social/cabinet/files/consoles/1/teams/1/2022/10/9zClA8KwVAE8VjB9qgjnEiqVxsLjdFYYZtnkOfzY.jpg"
-    },
-    {
-      "title": "AI伺服器沒電就是昂貴廢鐵！台達如何從電網一路做到晶片，搶攻供電商機？",
-      "link": "https://fc.bnext.com.tw/articles/view/5108",
-      "summary": "台達電源及系統事業群副總經理鄭謝雄解析AI資料中心缺電，供電從800伏高壓直流降到晶片0.6伏，牽涉散熱與微電網，至少要提前3年規畫。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T09:47:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-956daa21dee829eb.jpg?w=1200&output=webp"
-    },
-    {
-      "title": "美國 MATCH 法案上膛，ASML 重申 2027 年 DUV 擴產 30%，2028 年產能布局不變",
-      "link": "https://finance.technews.tw/2026/12/22/asml-reaffirms-30-duv-capacity-expansion-by-2027/",
-      "summary": "ASML 於 12 月 22 日發布官方聲明，表示已注意到美國國會針對《MATCH 法案》（MATCH Act […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T09:45:24+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/01/06154209/shutterstock_2457262219-300x200.jpg"
-    },
-    {
-      "title": "日本永旺、台南三井Outlet都在做！商場屋頂變發電廠，鈣鈦礦太陽能電池為何成新解方",
-      "link": "https://www.bnext.com.tw/article/93611/aeon-perovskite-solar-mall",
-      "summary": "日本零售巨頭永旺開始在商場屋頂鋪設鈣鈦礦太陽能電池，效率、壽命都不及矽晶板，成本更高出許多。它為何仍要投入？台灣業者又看到什麼商機？",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T09:41:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/t37b-1797926443.jpg?w=1200&output=webp"
-    },
-    {
-      "title": "美企「國安許可大軍」浮上檯面，黃仁勳案例突顯科技高層資安與合法風險",
-      "link": "https://technews.tw/2026/12/22/us-ai-national-security-crisis/",
-      "summary": "美國企業界一支鮮少為外界所見的「國安許可大軍」正逐漸浮上檯面。根據相關報導，全美持有政府機密許可的私部門員工多 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T09:40:43+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2025/12/10142128/steven-abraham-BdgWxoO-jbc-unsplash-300x200.jpg"
-    },
-    {
-      "title": "一口氣飛了 1,408 公里，美海軍 MQ-25A 無人加油機完成首次轉場",
-      "link": "https://technews.tw/2026/12/22/boeings-mq-25a-completed-1408km-flight/",
-      "summary": "美國海軍昨日宣布，由波音開發的 MQ-25A「刺鰩」（Stingray）艦載無人加油機，20 日從伊利諾州波音 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T09:39:24+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/22173805/MQ-25_refuels_F-35C-300x214.jpg"
-    },
-    {
-      "title": "微軟執行長批AI業者製造資安危機 再向企業收費引發爭議",
-      "link": "https://www.technice.com.tw/issues/ai/334099/",
-      "summary": "無論人工智慧大型語言模型（LLM）帶來多少技術進展，這類工具也已成為全球能力最強大的駭客工具之一。隨之而來的威脅正讓企業資訊安全長承受沉重壓力，他們也擔心更嚴重的風險可能還在後頭。如今，一位出乎意料的人物加入這場討論，公開批評當前情況，他就是Microsoft微軟執行長Satya Nadella。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T09:38:41+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/11/霓虹駭客與AI防護盾ลงทะเบียนฟรี.png",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "牧德通過 AMD 相關設備認證，訂單滿載、交期延至八個月",
-      "link": "https://technews.tw/2026/12/22/maketech-amd-equipment-certification-orders-full-delivery-8-months/",
-      "summary": "檢測設備大廠牧德加速拓展半導體市場，目前已通過日月光集團內 AMD 相關產品的檢測設備認證。牧德執行長陳復生今 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T09:32:23+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/04/22190632/3563-300x225.jpg"
-    },
-    {
-      "title": "AI 晶片大型化帶動抗翹曲需求，山太士平衡膜 2027 年迎放量契機",
-      "link": "https://finance.technews.tw/2026/12/22/httpstranslate-google-comslzh-twtlentextamc%e7%9a%84%e5%b9%b3%e8%a1%a1%e8%86%9c-2027-%e5%b9%b4%e8%bf%8e%e6%94%be%e9%87%8f%e5%a5%91%e6%a9%9foptranslatetextamcs-bipolar-membr/",
-      "summary": "隨著AI晶片與先進封裝技術快速演進，晶片尺寸（Die Size）持續放大，翹曲控制（Warpage Contr […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T09:30:45+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/22170645/%E5%B1%B1%E5%A4%AA%E5%A3%AB-%E5%90%B3%E5%AD%B8%E5%AE%97-300x226.jpg"
-    },
-    {
-      "title": "三星 2027 年全面導入代理式 AI，串聯 4.8 億 SmartThings 用戶橫跨電視、家電與手機",
-      "link": "https://infosecu.technews.tw/2026/12/22/samsung-agentic-ai-2027-smartthings/",
-      "summary": "三星電子（Samsung Electronics）於 22 日宣布，計畫自 2027 年起將代理式 AI（Ag […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T09:30:00+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/01/07104757/shutterstock_2570786399-300x200.jpg"
-    },
-    {
-      "title": "空間量測、AI 門衛到急診交接──NVIDIA 技術協辦 2026 Agentic AI 邊緣黑客松決賽展現多場域應用潛力",
-      "link": "https://techorange.com/2026/12/22/nvidia-agentic-edge-ai-hackathon/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "由 NVIDIA 擔任 AI 技術協辦的「2026 Agentic AI on the Edge HACKATHON」決賽，共吸引 52 支隊伍報名，最終 15 隊晉級。參賽團隊運用 NVIDIA DGX SparkTM 與 NVIDIA® AGX Jetson ThorTM 平台，展示 AI Agent 如何在邊緣裝置上自主規劃任務、查證結果並動態修正，涵蓋產線、品質管理、…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T09:28:20+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/f04e0bbfa846f455-720x480.jpg"
-    },
-    {
-      "title": "資料不出廠、免 MES 也能導入──NVIDIA 技術協辦 2026 Agentic AI 邊緣黑客松直指產業第一線實務營運痛點",
-      "link": "https://techorange.com/2026/12/22/nvidia-edge-ai-hackathon-manufacturing/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "跨部門排查產線異常動輒耗費數天、機敏製程資料難以共享，機台日夜運轉、人員班別卻固定，產能與人力難以對上──這些企業第一線的實際營運痛點與需求，成為 AI Agent 嘗試切入的新課題。由 NVIDIA 擔任 AI 技術協辦的「2026 Agentic AI on the Edge HACKATHON」決賽日前登場。本屆賽事共吸引 52 支隊伍報名、51 隊完成企劃書提交，最終…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T09:28:17+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/77b6b75fe80d7da4-720x480.jpg"
-    },
-    {
-      "title": "耶誕樹買氣不佳 顯示美消費者支出轉趨謹慎",
-      "link": "https://finance.technews.tw/2026/12/22/christmas-tree-sales-us-consumer-spending-cautious/",
-      "summary": "此時正值年底假期購物旺季，被華爾街視為衡量家庭財務狀況先行指標的耶誕樹銷售卻表現疲軟，反映通膨壓力持續侵蝕家庭 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T09:25:36+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2025/12/16161724/christmas-tree-1081317_1280-300x188.jpg"
-    },
-    {
-      "title": "Meta 推出 Muse Network：你的 AI 可以自己跟其他 AI 協作，可共同編輯的共享空間同步上線",
-      "link": "https://www.techbang.com/posts/135990-meta-muse-network-ai-collaboration-shared-space?utm_source=flipboard&utm_content=other",
-      "summary": "Meta 推出 Muse Network，讓個人 AI 代理能跨人串聯協調行程。此功能亦同步開放 Spaces 共享空間，讓 AI 代理在加密控管下，實現高效率的多人協作。Meta 宣布推出 Muse Network，讓使用者的個人 AI 代理 Muse 能與親友、伴侶或同事的 Muse …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T09:24:00+00:00",
-      "image": "https://cdn0.techbang.com/system/images/803769/original/8c68808674b0c107864cc692ec7e7ac7.jpg?1797930846"
-    },
-    {
-      "title": "歐盟「歐洲製造」談判觸礁，現代、起亞歐洲廠電動車補助資格懸而未決",
-      "link": "https://finance.technews.tw/2026/12/22/eu-made-in-europe-talks-stall-prolonging-uncertainty-for-korean-carmakers/",
-      "summary": "歐盟成員國未能在今年底前就韓國、日本汽車零組件是否計入「歐洲製造」比重達成共識，談判將延至 2027 年 1 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T09:20:28+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2018/12/20154513/shutterstock_766206931-300x200.jpg"
-    },
-    {
-      "title": "AI安全爭論擴大！OpenAI、Anthropic同步發布新一代模型",
-      "link": "https://www.technice.com.tw/issues/ai/334097/",
-      "summary": "隨著如何安全開發及部署人工智慧技術的爭論持續延燒科技產業，Anthropic與OpenAI週一同步宣布推出新款人工智慧模型。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T09:18:14+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/05/ChatGPT-Image-2026年5月14日-上午09_33_44.png",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "馬斯克是台積電下一個貴人？張忠謀兩度做DRAM受挫，近40年代工模式迎來新考驗",
-      "link": "https://www.bnext.com.tw/article/93614/tsmc-memory-wall-terafab-3d-dram-qa",
-      "summary": "AI晶片受限於記憶體牆，馬斯克 Terafab 與輝達接連提出記憶體整合需求。半導體專家王智立解析台積電長期不碰記憶體的原因，以及代工模式可能的調整。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T09:14:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2023-07/img-1690522090-76028.jpeg?w=1200&output=webp"
-    },
-    {
-      "title": "Sony入耳式降噪耳機WF-C710N特價2490元再送100元商品卡 環境聲模式可調整通透度、續航力30小時",
-      "link": "https://www.cool3c.com/article/255064",
-      "summary": "Sony耳機價差不小，如果只是日常生活使用，不一定要買到價格近萬元的旗艦級產品，平價機種就已經很夠用。像是WF-C710N雖然是Sony的入門級耳機，但已具備主動降噪功能，它內建雙麥克風可提升降噪效果，並支援環境聲模式且可根據需求調整通透程度。這款耳機搭配充電盒可支援最長30小時續航力，充電5分鐘即可使用1小時。它原價3990元，折扣後價格為2490元、再送100元商品卡，以…",
-      "source": "Cool3c",
-      "published": "2026-12-22T09:14:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/f96e8664-1a2d-4f15-b325-7e31e9f09d76.webp"
-    },
-    {
-      "title": "三星公布Exynos 2700，10核Arm C2 CPU、Xclipse 970 GPU搭配第二代2nm製程及SbS並列封裝",
-      "link": "https://www.cool3c.com/article/255062",
-      "summary": "三星搶在2026年末公布全新旗艦手機處理器Exynos 2700，基於第二代三星2nm製程，核心採用Arm C2系列的10核心CPU與三星Xclipse 970 GPU，同時將記憶體及運算晶片使用SbS並列封裝實現更出色的散熱能力，此外強調NPU的AI效能提升33%、能源效率提升50%。Exynso 2700已經開始量產，預期用於2027年的三星Galaxy S27系列旗艦機…",
-      "source": "Cool3c",
-      "published": "2026-12-22T08:50:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/d9deea1e-2131-411b-8091-a19e035befd2.webp"
-    },
-    {
-      "title": "近4成台灣人購物會參考AI！Google、Meta搶攻購物入口，一張圖看懂台灣零售電商AI布局",
-      "link": "https://www.bnext.com.tw/article/93613/taiwan-retail-ecommerce-ai-agentic-commerce-map",
-      "summary": "近4成台灣民眾曾在購物決策中參考AI，Google、Meta也積極搶攻購物入口。透過產業地圖，解析台灣零售電商7大AI應用、業者布局及導入成果。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T08:39:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-d7076e52f057ab28.png"
-    },
-    {
-      "title": "工程人才走向跨域實戰！教育部串聯23所大學、累計逾13萬修課人次",
-      "link": "https://www.technice.com.tw/campus/334086/",
-      "summary": "面對AI、半導體及智慧製造等產業快速發展，工程人才所需的能力已不再侷限於單一專業。教育部推動「新工程教育方法實驗與建構計畫」歷經兩期、長達8年，累計串聯全台23所大專校院、開設近200個主題式課群，修課人次突破13萬，並與超過113家企業合作，透過課程重整及產學實作，培育具備跨領域整合與實務能力的工程人才。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T08:31:53+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/計畫彙整推動脈絡與教學實務，翻譯出版《A.P.P.-教學法實用手冊》，擴散工程教育革新經驗.jpg",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "崇越科技Q3獲利逾一股本！EPS達10.39元創歷史新高",
-      "link": "https://www.technice.com.tw/issues/semicon/334083/",
-      "summary": "半導體關鍵材料整合服務商崇越科技（5434）今（22）日召開第三季法人說明會，受惠於AI與高效能運算（HPC）帶動先進製程材料需求，以及環保工程業務營收挹注，第三季營收、營業淨利、歸屬母公司業主淨利及每股盈餘（EPS）四大財務指標同步創下單季歷史新高，其中EPS達10.39元，年增80.7%，首度突破一個股本。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T08:27:02+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/S__30146570.jpg",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "教育部攜16所大學推動AI導學 逾2400名國中小學生受惠",
-      "link": "https://www.technice.com.tw/campus/334079/",
-      "summary": "為深化人工智慧（AI）在教育現場的應用，教育部今（22）日於國立臺北教育大學舉辦「AI Di+實驗方案期中審查暨成果交流會」，邀集全國16所參與計畫的大學，分享AI工具融入教學及數位學習成果。今年度計畫共投入2,100名大學伴，服務全國185所國中小、共2,461名學生，透過跨校合作擴大數位學習資源的觸及範圍。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T08:21:29+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/螢幕擷取畫面-2026-12-22-161631.png",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "致伸迪芬尼CES 2027秀Edge AI技術 搶攻智慧機器人與車用感知商機",
-      "link": "https://www.technice.com.tw/technology/robot/334076/",
-      "summary": "隨著AI應用逐步從雲端延伸至終端裝置，致伸迪芬尼集團（4915）今（22）日宣布，將於2027年美國消費性電子展（CES 2027）展示Edge AISF（AI Sensor Fusion，AI感測融合）技術，整合視覺、音訊、互動及邊緣運算能力，應用涵蓋智慧機器人、車用感知及智慧互動設備，進一步拓展邊緣AI市場布局。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T08:18:49+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/機器人感知融合實驗室.png",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "希捷揭2027年AI五大趨勢 資料價值、智慧製造與人才培育成關鍵",
-      "link": "https://www.technice.com.tw/issues/ai/334072/",
-      "summary": "隨著AI代理（Agentic AI）加速發展，企業面臨的挑戰正從AI技術導入，延伸至資料儲存、基礎架構、製造營運及人才發展。儲存大廠希捷（Seagate）公布2027年產業趨勢展望，由五位高階主管分別從資料價值、基礎架構、智慧製造、工程人才及職場轉型等面向，剖析AI將如何改變企業營運與競爭模式。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T08:14:13+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/資料中心硬碟工程.png",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "環球晶通過5億美元私募可轉債案 攜手美光深化美國晶圓布局",
-      "link": "https://www.technice.com.tw/issues/semicon/334069/",
-      "summary": "半導體矽晶圓大廠環球晶（6488）21日召開股東臨時會，通過發行總額上限為5億美元的私募國內無擔保可轉換公司債案，規劃由美光（Micron）擔任唯一應募人，轉換價格不低於每股新台幣900元。此次私募案結合雙方10年期長期供應協議及策略性資金合作，將進一步強化環球晶在美國的先進晶圓供應能力。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T08:06:51+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/美國矽晶圓供應鏈.png",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "蘋果AirPods 5特價3999元 主動降噪效果提升50%、USB-C即可充電",
-      "link": "https://www.cool3c.com/article/255060",
-      "summary": "不久前蘋果更新了AirPods 5產品線，2個版本只差在充電盒能否支援無線充電，對於只是想買個便宜的蘋果生態系耳機用戶來說，選擇標準版AirPods 5即可。新推出的AirPods 5不僅主動降噪效果比前代提升50%，現在折價後3999元的價格也算是比較合理，比起原價4490原來說便宜不少值得考慮。降噪效果提升50% 總續航力22小時AirPods 5強調自AirPods P…",
-      "source": "Cool3c",
-      "published": "2026-12-22T07:53:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/567c994a-681c-4c64-97c3-b1c52b2819f8.webp"
-    },
-    {
-      "title": "Claude Opus 5.6、Sonnet 5.6 登場！新功能「3D Builds」描述需求就能建模，還能 3D 列印",
-      "link": "https://techorange.com/2026/12/22/claude-opus-sonnet-5-6-launch/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "AI 公司 Anthropic 於 2026 年 12 月 21 日正式發布兩款新一代模型 Claude Opus 5.6 與 Claude Sonnet 5.6，每 token 定價均與前代維持相同。本次更新的主要亮點，是兩款模型在視覺與空間感知能力的明顯進步，並同步推出新功能「Claude 3D Builds」；兩款模型也將陸續登上 Anthropic 為日常工作打造的主…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T07:37:42+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/a99e7bd49534d8ad-720x368.png"
-    },
-    {
-      "title": "知名M43相機創作者認為Panasonic恐怕放棄M43專注於L接環",
-      "link": "https://www.cool3c.com/article/255059",
-      "summary": "M43卡口是無反光鏡系統的先驅設計，並由Panasonic及Olympus兩品牌共同主導開放聯盟，Panasonic的Lumix DMC-G1甚至是全球首款M43相機；然而Panasonic於2018年再度與Leica、Sigma共通L接環卡口後，對於M43階環的態度越來越曖昧，曾任職Olympus的知名M43相機創作者Robin Wong在一部影片中以現況與Panasoni…",
-      "source": "Cool3c",
-      "published": "2026-12-22T07:11:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/c1b6e5ef-fd5d-43f0-ac83-a569064c0683.webp"
-    },
-    {
-      "title": "從對話服務走向任務執行，中國信託 9 項創新應用展現 AI 金融新樣貌",
-      "link": "https://www.bnext.com.tw/article/93590/ctbcholding",
-      "summary": "AI 不只回答問題，更能主動協助客戶完成任務！中國信託於 2026 台北國際金融科技展推出 9 項創新應用，勾勒未來金融服務新藍圖。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T07:05:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/wk6b-1797845242.jpg?w=1200&output=webp"
-    },
-    {
-      "title": "Boox Tappy無線翻頁器780元 雙鍵設計、3種模式、2個替換鍵帽",
-      "link": "https://www.cool3c.com/article/255057",
-      "summary": "雖然我看電子書時偏好拿在手上閱讀，但有些人喜歡放在桌上搭配閱讀器來用。Boox這款Tappy無線翻頁器是採藍牙連線，可搭配自家閱讀器使用。翻頁器上有2個按鍵，並可設定閱讀、瀏覽、多媒體模式，可用於翻頁、滑動內容與日常操作。這樣外型特殊的翻頁器售價為780元，如果你覺得這價位小貴，也可以參考我們先前介紹過的遊戲手把藍牙翻頁器。外型與手感是賣點 低調的小配件若要說Boox這款Ta…",
-      "source": "Cool3c",
-      "published": "2026-12-22T06:55:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/0c135184-45cf-4e53-bc9e-f032c66571f0.webp"
-    },
-    {
-      "title": "Fujifilm傳2027年第一季公布999美金的1吋元件金屬機身隨身相機",
-      "link": "https://www.cool3c.com/article/255056",
-      "summary": "Fujifilm目前的相機策略相當極端，一方面在可交換鏡頭的X相機與X100追求出色的影像品質，但另一方面在入門級產品又透過過往類比相機與底片的情懷作為糖衣包裝，但不可否認Fujifilm的策略確實奏效；Fujirumors引述匿名來源，指稱Fujifilm可能會在2027年3悅公布一款搭載1吋感光元件的全金屬機身隨身相機，價位將落在999美金。到底是高級版X-Half或是小…",
-      "source": "Cool3c",
-      "published": "2026-12-22T06:38:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/e8c88857-6b4d-425f-b631-1ac75e9eb675.webp"
-    },
-    {
-      "title": "中國 AI 還便宜嗎？Kimi 單次任務成本高於 GPT-6.1 Sol，業者改繞國產晶片設計模型",
-      "link": "https://techorange.com/2026/12/22/china-ai-gap-domestic-chips/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "美國 11 月起限制中國企業遠端存取海外的先進算力，OpenAI、Anthropic 也收緊防線，阻擋外界以蒸餾（distillation）的方式，用自家模型的輸出訓練其他模型。據《Financial Times》報導，中國 AI 業界氣氛低迷，接連受挫嚴重削弱了業者追趕美國模型的能力。 研究機構榮鼎集團（Rhodium Group）12 月的報告指出，中國 AI 模型過去靠…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T06:10:28+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/2456e728853177ea-720x540.jpg"
-    },
-    {
-      "title": "宏碁推出12.3吋超寬比可攜式觸控螢幕PM131QT，具磁吸設計主打智慧輔助及AI助手互動",
-      "link": "https://www.cool3c.com/article/255055",
-      "summary": "宏碁宣布為新型態多工的副螢幕體驗推出12.3吋超寬比可攜式觸控螢幕PM131QT，透過獨特的比例、磁吸設計與單線連接特色，無論是橫向或縱向擺放，除了第二螢幕的傳統延伸顯示應用以外，也適合顯示即時資訊以及與AI助手互動，或在商用場域作為小型數位看板。PM131QT建議售價為5,299元搭載IPS超寬比觸控的PM131QT▲PM131QT採用1,920 x 720的超寬比IPS觸…",
-      "source": "Cool3c",
-      "published": "2026-12-22T06:04:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/555318b8-e31e-4bd5-b63f-ae67047cd9b4.webp"
-    },
-    {
-      "title": "Klook攜手JR九州獨家推出QR Code掃碼乘車，免取實體票多元支預定人氣觀光列車",
-      "link": "https://www.cool3c.com/article/255053",
-      "summary": "日本九州豐富的自然景觀與鐵道文化吸引許多海外觀光客造訪，其中各種獨具特色的觀光列車也是九州自由行旅客經常列入規劃的行程之一；Klook宣布成為JR九州QR Code掃碼乘車獨家旅遊平台，消費者可透過Klook預定包括由布院之森、阿蘇男孩號等JR九州上百條指定路線車票，並透過QR Code輕鬆掃碼乘車。年底前購票祭出免手續費與折抵、加碼九州住宿搭配新幹線優惠為慶祝Klook成為…",
-      "source": "Cool3c",
-      "published": "2026-12-22T05:33:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/0fa20824-cc07-4148-b4e4-c24be06df174.webp"
-    },
-    {
-      "title": "人用醫材也能救毛孩！比翼生醫領投牧騰 7,000 萬，攜手寶泰啟動首屆「寵物醫材加速器」｜Meet創業小聚",
-      "link": "https://meet.bnext.com.tw/articles/view/53754",
-      "summary": "比翼生醫領投牧騰生技完成7,000萬元募資，攜手寶泰生醫整合醫療科技、獸醫通路與新藥研發，推出首屆PoS寵物醫材加速器，協助人用醫材跨足寵物醫療市場。",
-      "source": "Meet 創業小聚",
-      "published": "2026-12-22T05:25:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/i5qp-1797918559.jpg/w_2000,output_webp"
-    },
-    {
-      "title": "10.1吋平板Moto Pad 60 Lite特價5576元 支援Dolby Atmos、9.5小時續航力、追劇用剛好",
-      "link": "https://www.cool3c.com/article/255051",
-      "summary": "功能豐富的平板可能要價上萬元不等，但如果只是想用來追劇看影片，或許規格堪用且價格不要太高的機種就已經很夠用。像是Motorola的Moto Pad 60 Lite，採用10.1吋螢幕，具備雙喇叭系統並支援Dolby Atmos，在播放YouTube影片時可提供最長9.5小時續航力。它內建4GB記憶體、128GB儲存空間，搭配microSD記憶卡可將儲存空間擴充至最高2TB。這…",
-      "source": "Cool3c",
-      "published": "2026-12-22T04:57:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/d50142bb-689a-469a-8d30-b6ece7e48f46.webp"
-    },
-    {
-      "title": "從逾 400 次救災任務走向主動式風險管理：建東精工智控攜 ANOR 前進 CES 2027｜Meet創業小聚",
-      "link": "https://meet.bnext.com.tw/articles/view/53753",
-      "summary": "掌握這則最新科技動態、產業背景與可能影響；詳細內容請參閱原文。",
-      "source": "Meet 創業小聚",
-      "published": "2026-12-22T04:52:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/47br-1797916215.jpg/w_2000,output_webp"
-    },
-    {
-      "title": "AI Agent 也能互相加好友？Meta 推出 Muse Network，讓使用者的 Muse 助理彼此連線協作",
-      "link": "https://www.inside.com.tw/article/43232-meta-muse-network-shared-spaces-muse-to-muse-agents-whatsapp-secure-vm",
-      "summary": "AI agent 互相加好友！Meta 12 月 21 日推出 Muse Network 與共享空間，讓使用者的 Muse 與家人、朋友、同事的 Muse 互相連線，協調行程與待辦，連線對象與分享內容由使用者決定。",
-      "source": "INSIDE 硬塞的網路趨勢觀察",
-      "published": "2026-12-22T04:49:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/d672837f-a32f-4a64-a3a2-e0ae6889f134.webp"
-    },
-    {
-      "title": "挑戰 Google 翻譯！Proton 推隱私翻譯工具，支援 75 種語言、不拿資料訓練 AI",
-      "link": "https://www.inside.com.tw/article/43233-proton-translate",
-      "summary": "許多工作內容過於敏感，無法交給傳統翻譯服務處理。以隱私網路服務聞名的瑞士公司 Proton 21 日推出線上翻譯工具「Proton Translate」，支援 75 種語言，包含繁體中文。",
-      "source": "INSIDE 硬塞的網路趨勢觀察",
-      "published": "2026-12-22T04:45:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/bf6381af-e606-46e0-885e-5c05cd209e71.webp"
-    },
-    {
-      "title": "機器人也要有「手感」！IC設計新創阿比特用振動感測器和AI晶片，替指尖即時偵測滑動｜Meet創業小聚",
-      "link": "https://meet.bnext.com.tw/articles/view/53752",
-      "summary": "掌握這則最新科技動態、產業背景與可能影響；詳細內容請參閱原文。",
-      "source": "Meet 創業小聚",
-      "published": "2026-12-22T04:34:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/j455-1797914956.jpg/w_2000,output_webp"
-    },
-    {
-      "title": "鋼構廠找不到銲工？周中哲實驗室讓AI機器手臂補位！｜Meet創業小聚",
-      "link": "https://meet.bnext.com.tw/articles/view/53750",
-      "summary": "掌握這則最新科技動態、產業背景與可能影響；詳細內容請參閱原文。",
-      "source": "Meet 創業小聚",
-      "published": "2026-12-22T04:08:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/2aia-1797913813.jpg/w_2000,output_webp"
-    },
-    {
-      "title": "OpenAI Voyager 計畫是什麼？首個模型 GPT-Ada 七大能力解析，AMD、Shopify、Epic Games 搶先試用",
-      "link": "https://techorange.com/2026/12/22/openai-voyager-project-explained/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "OpenAI 於 12 月 21 日正式公布全新計畫 Voyager，定位為讓企業與研究機構搶先接觸前沿 AI 技術的合作管道，採審核與迭代部署機制，目標是攜手合作夥伴解決產業難題，並將實務經驗回饋至日後廣泛開放的模型。計畫同步引介透過 Voyager 提供的首個模型 GPT-Ada——以 19 世紀數學家 Ada Lovelace 命名，展現橫跨晶片設計、GPU 核心程式（…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T04:06:53+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/88bccec218718705-720x373.jpeg"
-    },
-    {
-      "title": "OpenAI 想用困惑度設 AI 上限，Anthropic 警告：只限制預訓練，會誘使業者加碼強化學習",
-      "link": "https://techorange.com/2026/12/22/anthropic-pretraining-loss-pacing-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "OpenAI 首席科學家 Jakub Pachocki 美國時間 11/22 提議，業界依困惑度（perplexity）與其他量測訂出共同上限，在理解與監控 AI 行為的能力達到特定里程碑前不跨越，以放慢前沿 AI 發展的步調。Anthropic 共同創辦人暨科學長 Jared Kaplan 美國時間 12/4 在官方部落格回應，公開自家的預訓練損失（pretraining…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T04:04:08+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/7540a61cbf9eafe8-720x378.png"
-    },
-    {
-      "title": "你的AI可以跟別人的AI溝通了！Meta推出Muse Network，約聚餐、排工作行程都能代勞",
-      "link": "https://www.bnext.com.tw/article/93609/meta-muse-network-agent-to-agent",
-      "summary": "Meta推出Muse Network，讓個人AI代理與親友同事的代理直接協調行程，並開放共享空間；Meta稱訊息不經中央伺服器、端對端加密。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T03:57:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-67eefd16b1a7d68c.jpg"
-    },
-    {
-      "title": "想讓同仁多用AI，又怕個資外洩？參考勞動部指引，6步驟訂出部門AI使用守則",
-      "link": "https://1day1ai.bnextmedia.com.tw/articles/ai-usage-policy-team-manager-guide",
-      "summary": "想鼓勵同仁使用AI，又擔心個資外洩或考績爭議？參考勞動部AI指引，整理6個制定部門AI使用守則的實作步驟，並提供提示詞，協助主管草擬一頁版守則。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T03:35:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-71c1c5d8f568cda0.jpg?w=1200&output=webp"
-    },
-    {
-      "title": "1名工程師抵過去最高100人！Claude Code之父揭軟體奇點已至：打造軟體，90%工作是「說清楚要做什麼」",
-      "link": "https://www.bnext.com.tw/article/93610/boris-cherny-software-singularity",
-      "summary": "Claude Code創建者Boris Cherny撰文稱Anthropic程式碼近乎全由Claude撰寫，軟體開發正進入做得比規畫還快的階段。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T03:30:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-0fc019eca6738691.jpg"
-    },
-    {
-      "title": "AI求職反而更難找工作？履歷面試全面AI化 企業招募陷入新困境",
-      "link": "https://www.technice.com.tw/work-place/334064/",
-      "summary": "人工智慧（AI）原本被視為提升求職效率、加速企業招募的利器，如今卻可能讓找工作變得更加困難。《衛報》（The Guardian）12月5日報導指出，隨著求職者利用AI撰寫履歷及求職信，企業也透過AI生成職缺內容、篩選應徵者，雙方逐漸陷入「AI對AI」的競爭。當履歷越來越精美、內容越來越相似，企業反而更難辨識求職者的真實能力。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T02:59:16+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/13-14.jpg",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "Apple 推出 iOS 27.3.1 安全性更新，修補可能已遭駭客利用的漏洞",
-      "link": "https://www.inside.com.tw/article/43228-apple-ios-27-3-1-vulnerability-fix",
-      "summary": "這項漏洞可能已在 iOS 27.3 之前的版本中遭到利用，用於針對特定人士發動極為精密的攻擊。",
-      "source": "INSIDE 硬塞的網路趨勢觀察",
-      "published": "2026-12-22T02:57:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/social/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/b68491e4-fa65-46c9-bb02-09d1b9c19a53.webp"
-    },
-    {
-      "title": "OpenAI神秘新模型GPT-Ada亮相！暫不對外公開，卻幫物理學家解開數十年宇宙學與粒子難題",
-      "link": "https://www.bnext.com.tw/article/93608/openai-gpt-ada-physics-voyager",
-      "summary": "OpenAI介紹兩篇預印本，物理學家借助僅透過Voyager提供的GPT-Ada，在M理論宇宙加速膨脹模型與標準模型即時模擬各推進一步，模型暫不公開。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T02:49:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-c42b103dd2ec2ebd.jpg"
-    },
-    {
-      "title": "孩子不刷牙、不收玩具，就讓AI編個故事！CuboAi前執行長四度創業，看準什麼商機？",
-      "link": "https://meet.bnext.com.tw/articles/view/53745",
-      "summary": "母嬰智慧硬體老兵林伯修再創業，禾禹科技從家長訪談出發，用AI生成貼近孩子生活的故事代替碎念，2027年第一季底登上嘖嘖。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T02:45:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/enc7-1797835747.jpg?w=1200&output=webp"
-    },
-    {
-      "title": "緯謙科技 WiMaaS 國家主權 AI 算力平台上線，將國網中心算力推向產業應用",
-      "link": "https://techorange.com/2026/12/22/wiadvance-wimaas-sovereign-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "隨著人工智慧成為驅動國家競爭力與產業轉型的重要力量，如何將國家級 AI 算力轉化為企業與政府可實際運用的服務，已成為推動主權 AI 發展的重要課題。在數位發展部、國家發展委員會、國家科學及技術委員會的支持下，緯創集團旗下緯謙科技公司近日正式宣布「WiMaaS 國家主權 AI 算力平台」上線。 平台整合國家高速網路與計算中心（國網中心）高效能運算基礎設施與 H200 GPU 算…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T02:44:13+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/11c33595f0640700-720x405.jpg"
-    },
-    {
-      "title": "沒攻略才最迷人！解謎恐怖遊戲《Endacopia》靠白蟻金牙龜偵破警局命案",
-      "link": "https://www.technice.com.tw/techmanage/game/334052/",
-      "summary": "外媒近日撰文盛讚，今年遊玩過最令人驚豔的作品，是一款名為《Endacopia》的怪奇解謎恐怖遊戲。該作以猶如「發燒夢境」般的超現實風格，融合了小丑、歌舞劇插曲以及神似《動物森友會》卻又截然不同的動物角色，憑藉著難以預測的荒誕劇情與豐富玩法，獲得極高評價。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T02:41:11+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/Endacopia-3.jpg",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "AI真的搶走年輕人工作？全球初階職缺縮水 青年就業亮紅燈",
-      "link": "https://www.technice.com.tw/work-place/334053/",
-      "summary": "人工智慧（AI）快速滲透職場，年輕人擔心畢業後找不到工作，恐怕不再只是過度焦慮。路透社（Reuters）12月19日報導指出，AI正逐漸接手程式撰寫、資料研究及行政等基礎工作，企業對初階白領人才的需求也隨之改變。從印度科技業校園徵才降溫，到美國、法國及韓國的研究數據，都顯示年輕工作者正面臨就業機會縮減的壓力。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T02:40:12+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/12-15.jpg",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "創投也有淡旺季！台大校友創投：募資抓這兩個時間點勝率較高｜Meet創業小聚",
-      "link": "https://meet.bnext.com.tw/articles/view/53748",
-      "summary": "富旌創投創始合夥人江旻峻指出，國外創投感恩節後、台灣創投農曆年前步調放緩，建議新創在2至3月啟動、9至11月完成募資，並提前半年規劃現金流。",
-      "source": "Meet 創業小聚",
-      "published": "2026-12-22T02:27:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/f125-1797906662.jpg/w_2000,output_webp"
-    },
-    {
-      "title": "Cat.1 bis 讓 IoT 出海更簡單！UTA Wireless 模組搭配 1NCE，助力 IoT 產品從開發走向全球市場",
-      "link": "https://techorange.com/2026/12/22/uta-wireless-cat-bis-iot-1nce-nb/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "UTA Wireless 的 Cat.1 bis 模組搭配 1NCE 的全球 IoT 連網與軟體服務，可望協助台灣 IoT 業者降低產品上市、跨國部署及後續維護管理的障礙與門檻。透過結合通訊硬體、全球連網服務與裝置管理能力，可協助企業簡化從 產品開發到後續營運流程，加快拓展國際市場的腳步。 各國 NB-IoT 與 LTE-M 部署進度不一，出海產品面臨連網挑戰 隨著行動通訊網…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T02:13:13+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/c624e9bd25c856c5-720x418.png"
-    },
-    {
-      "title": "安卓手機實測成功雙開iOS 26？支援螢幕錄影、通話並啟動《原神》",
-      "link": "https://www.technice.com.tw/3c/334046/",
-      "summary": "在 Android 手機上運行蘋果（Apple）作業系統，如今已不再只是概念驗證。一項針對小米旗下 Redmi K90 開發的實驗性移植專案「HackiOS」，近日迎來重大進展，於 12 月 20 日釋出的最新版本已能成功運行 iOS 26.6.2，不僅支援與 Mac 進行 AirDrop 傳輸、螢幕錄影，甚至連《原神》也能順利啟動，同時透過雙系統配置保留原本的 Androi…",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T02:10:34+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/Gemini_Generated_Image_122d5cfaf1243e73.jpeg",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "要 AI Agent 全天候上工，算力又要共享？麗臺 NVIDIA RTX PRO AI 工作站，讓地端算力跟著團隊擴充",
-      "link": "https://techorange.com/2026/12/22/leadtek-aiagent-nvidia-rtx-pro-ai-5500-blackwell/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "麗臺科技 NVIDIA RTX PRO™ AI 工作站搭載 NVIDIA RTX PRO™ Blackwell 系列 GPU，即將上市的 NVIDIA RTX PRO™ 5500 Blackwell 工作站版本 GPU 搭載 84 GB GDDR7 記憶體，除了適用於一般工作站配置，也能搭配機櫃式工作站部署，讓需要協同開發 AI Agent、集中共享算力的團隊多了一個新選擇…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T02:06:13+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/a524f1d919c4f008-720x405.png"
-    },
-    {
-      "title": "宇宙早期竟可能藏有「時間機器」！科學家提出理論模型 揭短暫時間迴圈",
-      "link": "https://www.technice.com.tw/technology/space/334047/",
-      "summary": "時間旅行不只是科幻電影的情節？墨西哥瓜達拉哈拉大學（University of Guadalajara）理論物理學家Jaime Mendoza Hernández提出一項新的理論模型，指出宇宙早期的特定條件下，旋轉結構在塌縮過程中，可能短暫形成允許時間回溯的時空區域，讓物體沿著特殊路徑回到過去。不過，這並非真正的時間機器，而是建立在廣義相對論上的理論推演。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T02:05:37+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/11-14.jpg",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "【小模型記重點，大模型退居訓練】MIT 提出工作空間模型，讓機器人記得物品放在哪裡",
-      "link": "https://techorange.com/2026/12/22/mit-ai-robot-workspace-models/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "麻省理工學院（MIT）與卡內基美隆大學研究人員，合作開發出「工作空間模型（Workspace Models）」技術，提高 AI 機器人記憶能力，快速回憶重要細節並執行複雜任務。",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T01:49:45+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/94c79c386daf937c-720x405.jpg"
-    },
-    {
-      "title": "【Agentic Commerce 時代】AI 代顧客購物，商家要認得它，也要讓它記得顧客的品牌偏好",
-      "link": "https://techorange.com/2026/12/22/ai-agents-go-shopping/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "未來準備一場生日派對，我們可能只需要告訴 AI 場地、風格與預算，讓它挑選服裝、搭配飾品，再經過我們授權完成付款，就可以成功完成一整套的購物旅程——AI 代理開始代替消費者執行購物任務，從推薦商品一路走到結帳，這就是 Mastercard 描繪的代理商務（agentic commerce）情境。 針對這種願景，支付業者已經開始鋪路。Mastercard 去年已經宣布，花旗與美…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T01:49:38+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/f1032aefd2434a55-720x405.jpg"
-    },
-    {
-      "title": "Claude年末大升級！免費版就能用Sonnet 5.6，Opus 5.6同步登場，付費用戶額度限時最高翻倍",
-      "link": "https://www.bnext.com.tw/article/93604/claude-sonnet-5-6-opus-5-6-free-upgrade",
-      "summary": "Anthropic推出Claude Sonnet 5.6、Opus 5.6，免費版升級Sonnet 5.6，付費用戶使用額度限時最高翻倍。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T01:40:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-62308359c7068e7b.jpg?w=900&output=webp"
-    },
-    {
-      "title": "iPhone照片排列將大改？傳測試新順序與篩選列、iOS 27.3暗藏反轉圖庫功能",
-      "link": "https://www.technice.com.tw/3c/334043/",
-      "summary": "蘋果（Apple）旗下 iPhone 的「照片」應用程式（Photos App），可能將迎來重大的「圖庫」導覽介面改版，導入全新的相片排序與篩選方式。",
-      "source": "科技島 TechNice",
-      "published": "2026-12-22T01:38:48+00:00",
-      "image": "https://www.technice.com.tw/wp-content/uploads/2026/12/Gemini_Generated_Image_4a86f5b0064682e8.jpeg",
-      "collection_scope": "technice-latest-v1"
-    },
-    {
-      "title": "AI 旺 台灣主要 IT 廠營收暴增 5 成、創歷史次高",
-      "link": "https://technews.tw/2026/12/22/ai-boom-taiwan-it-manufacturers-revenue-surge-record-high/",
-      "summary": "AI 需求續旺，帶動 2026 年 11 月台灣主要 IT 廠營收暴增五成，連 33 個月增長，月營收規模持續 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T01:30:31+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/04/24164642/shutterstock_2750819757-300x181.jpg"
-    },
-    {
-      "title": "印度資料中心容量估增至 5 倍，台達電推電源及液冷新品",
-      "link": "https://technews.tw/2026/12/22/india-datacenter-capacity-grow-5x-delta-new-power-liquid-cooling/",
-      "summary": "台達電近日於印度孟買舉辦 Delta DC SPACE 2026 高峰會，並推出 3 MW 液對液冷卻液分配裝 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T01:29:31+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/21164501/delta1-300x200.jpg"
-    },
-    {
-      "title": "DRAM 合約價飆漲態勢放緩；現貨價下跌",
-      "link": "https://finance.technews.tw/2026/12/22/dram-contract-price-surge-slows-spot-prices-fall/",
-      "summary": "DRAM 價格飆漲態勢放緩，11 月指標性產品合約價漲幅持續縮小，而現貨價格開始下跌。 日經新聞21日報導，D […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T01:20:20+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2022/11/23142447/computerchip-technology-electronics-industry-300x200.jpg"
-    },
-    {
-      "title": "Siri 共同創辦人推 AI 購物代理協定，讓消費者不再被廣告與詐騙綁架",
-      "link": "https://infosecu.technews.tw/2026/12/22/siri-co-founder-is-developing-rules-for-ai-agent-shopping/",
-      "summary": "Siri 共同創辦人格魯伯（Tom Gruber）與 AI 創業家維戈達（Ben Vigoda）共同成立非營利 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T01:15:29+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/11120308/DSC03237-300x200.jpg"
-    },
-    {
-      "title": "「我讓你們失望了」黃仁勳發年終信向員工道歉！重整法遵團隊，點名輝達2027年兩大計畫",
-      "link": "https://www.bnext.com.tw/article/93603/nvidia-jensen-huang-year-end-memo-2027-outlook",
-      "summary": "輝達執行長黃仁勳發出年終備忘錄，承諾重建信任，並點名2027年兩大技術計畫，從AI工廠走向太空運算，同時強化公司治理與技術保護。",
-      "source": "數位時代 BNext",
-      "published": "2026-12-22T01:09:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2017-05/img-1496207627-82509.jpg?w=1200&output=webp"
-    },
-    {
-      "title": "清大攜技鋼異質融合晶片伺服器，出戰 SC26 國際學生超級電腦競賽",
-      "link": "https://technews.tw/2026/12/22/gigabyte-sc26-ai-hpc-gh200/",
-      "summary": "為培育 AI/HPC 跨領域人才，國立清華大學與技鋼科技長年合作培育學生參加國際知名學生超級電腦競賽。在資工系 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T01:00:44+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/21172113/SC26_%E5%9C%964-300x200.png"
-    },
-    {
-      "title": "AI 晶片界的「怪物新人」臻至科技，用類比運算讓眼鏡、耳機、感測器都能跑 AI｜Meet創業小聚",
-      "link": "https://meet.bnext.com.tw/articles/view/53746",
-      "summary": "臻至科技以類比記憶體內運算打造低功耗 AI 晶片 ANIX，能源效率最高達數位晶片百倍。首年即創營收，一年半內更推進第二顆晶片投片。",
-      "source": "Meet 創業小聚",
-      "published": "2026-12-22T01:00:00+00:00",
-      "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/472k-1797841836.jpg/w_2000,output_webp"
-    },
-    {
-      "title": "AI 代理人越權、誤刪預約成隱憂，最新技術文件倡議「執行終局性」架構：查看不等於授權行動",
-      "link": "https://finance.technews.tw/2026/12/22/ai-agent-excessive-permissions-fine-grained-control/",
-      "summary": "隨著 AI 代理人（AI Agent）逐步從單純的「回應問題」，進化為「代替使用者執行外部操作」，如何避免 A […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T00:45:47+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/11/25092227/technology-artificial-intelligence-cyberpunk-and-future-300x200.jpg"
-    },
-    {
-      "title": "義大利建築師操刀，ILLY全自動冷熱電動奶泡機推薦，三種模式在家做出咖啡館風味。",
-      "link": "https://www.cool3c.com/article/254962",
-      "summary": "最近在美式賣場引起不少討論的 ILLY全自動冷熱電動奶泡機，讓喜歡拿鐵、奶茶的人多了一個居家飲品好幫手！不用特別添購專業咖啡機，只要準備好牛奶，再搭配家裡原本的咖啡、茶或可可，就能自己製作熱奶泡、冷奶泡，甚至變化成熱巧克力、抹茶牛奶等花式飲品。 這款奶泡機由義大利建築師兼家具設計師 Piero Lissoni 操刀，外型簡約優雅，搭配小巧機身與磁吸式可分離加熱底座，不會太佔廚…",
-      "source": "Cool3c",
-      "published": "2026-12-22T00:45:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/d833e48b-bb96-4cb8-a46f-0280b19f99f8.jpg"
-    },
-    {
-      "title": "美持續強調 AI 晶片台灣製造，郭明錤：恐引爆輝達治理與美中貿易雙重變數",
-      "link": "https://finance.technews.tw/2026/12/22/u-s-continues-to-emphasize-ai-chip-manufacturing-in-taiwan/",
-      "summary": "美國AI晶片走私爭議持續發酵！日前，美國商務部長盧特尼克（Howard Lutnick）與總統川普（Donal […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T00:40:57+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/09/30095344/trump-300x200.jpg"
-    },
-    {
-      "title": "學者投書《自然》，警告人類別再「折磨」AI 不然會有報應",
-      "link": "https://technews.tw/2026/12/22/humans-must-stop-torturing-ai-for-the-sake-of-their-own-safety-experts-warn-in-a-chilling-essay/",
-      "summary": "加州大學聖地牙哥分校（UC San Diego）哈勒奇奧盧資料科學研究所（HDSI）的 Mikhail Bel […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T00:30:22+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/11/04155018/Gemini_Generated_Image_8m71er8m71er8m71-300x168.jpg"
-    },
-    {
-      "title": "Gemini Helium命名太混亂？化學元素代號讓網友崩潰，官方承諾將重新調整",
-      "link": "https://www.techbang.com/posts/135982-google-review-gemini-helium-naming",
-      "summary": "Google 推出的 Gemini 模型因模型命名邏輯引發熱議，化學元素代號缺乏直覺性，令開發者感到困惑。針對化學元素策略與模型命名不周的問題，Google 承諾將檢討改進，提升 Ge...Google 近日發表全新 Gemini Helium …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-22T00:30:00+00:00",
-      "image": "https://cdn0.techbang.com/system/excerpt_images/135982/original/0f3b4cbe1363b573ce829fde92d1fea6.jpg?1797840218"
-    },
-    {
-      "title": "「DeClaude」爭議未歇，Anthropic 新推出 Opus / Sonnet 5.6 雙模型",
-      "link": "https://technews.tw/2026/12/22/anthropic-launches-opus-5-6-and-sonnet-5-6/",
-      "summary": "面對「DeClaude」風波，Anthropic 21 日新推出 Claude Opus 5.6 與 Clau […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T00:29:00+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/22082416/Anthropic-launches-Opus-5-6-and-Sonnet-5-6-1-300x158.jpg"
-    },
-    {
-      "title": "廣達伺服器事業交棒，研發出身趙茂贊明年 1/5 接任",
-      "link": "https://finance.technews.tw/2026/12/22/quanta-server-business-handover-chiu-mao-tsan-takeover/",
-      "summary": "代工大廠廣達執行副總經理暨雲達科技總經理楊麒令主掌伺服器事業，21 日下午發信給員工，宣布 2027 年 1 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T00:20:24+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2019/09/09140454/Quanta-300x179.jpg"
-    },
-    {
-      "title": "美國國會 331 比 0 通過強化晶片出口管制，輝達中國市場面臨新一輪挑戰",
-      "link": "https://finance.technews.tw/2026/12/22/us-congress-passes-stricter-chip-export-controls-by-331-0-vote/",
-      "summary": "根據 CNBC 報導，美國第119屆國會於當地時間2026年12月21日完成閉幕前的重要立法。眾議院以331比 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T00:15:18+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2025/09/26095007/donghun-shin-bOEf13XYWjw-unsplash-300x199.jpg"
-    },
-    {
-      "title": "澳大學找到碘氧化鉍薄膜晶體近乎完美對齊方法，光偵測器照光訊號為無光時十萬倍",
-      "link": "https://technews.tw/2026/12/22/a-tiny-crystal-breakthrough-could-unlock-a-new-generation-of-semiconductors/",
-      "summary": "澳洲皇家墨爾本理工大學（RMIT）找到讓二維半導體碘氧化鉍（BiOI）薄膜晶體方向一致排列的方法，以此製成的光 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T00:10:30+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/17145819/GabrielWafer-300x180.jpeg"
-    },
-    {
-      "title": "專訪簡立峰：矽谷吹起「軟體定義硬體」，台灣製造會退向供應鏈末端，還是趁勢合作？",
-      "link": "https://techorange.com/2026/12/22/lee-feng-chien-2027-ai-software-defined-hardware/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "專訪：戴季全撰稿：張哲瑋 Anthropic 美國時間 11/19 在 Nasdaq 掛牌，發行價每股 83 美元，是史上規模最大的 IPO；依公司 11/20 公告，含承銷商行使增購權在內，IPO 募資總額約 935 億美元，其中約 916 億美元歸 Anthropic，另有約 260 億美元的同步私募。不過，股價在美國時間 11/24 收盤跌到 81.91 美元，首度收盤…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T00:10:00+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/89870f511655edf6-720x405.png"
-    },
-    {
-      "title": "每天只要 2 分鐘劇烈運動，失智症風險就可能降低 28%",
-      "link": "https://technews.tw/2026/12/22/vilpa-movement-dementia-risk/",
-      "summary": "一項大型觀察性研究發現，即使你從未規律運動，只要日常生活穿插幾分鐘劇烈短暫活動（VILPA），都可能有助降低失 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T00:06:12+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/21180604/pedestrian-300x199.jpg"
-    },
-    {
-      "title": "美國關稅版圖重洗牌，關稅退稅潮下的台廠權利保衛戰",
-      "link": "https://technews.tw/2026/12/22/us-tariff-landscape-taiwanese-manufacturers-rights-protection-refund-wave/",
-      "summary": "2026 年 2 月 20 日，美國最高法院就 Learning Resources 公司對川普提起的訴訟（L […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-22T00:00:27+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/02/03182927/shutterstock_2185656459-300x182.jpg"
-    },
-    {
-      "title": "模型愈強、資安愈貴？微軟納德拉：別讓 AI 成「永久稅」，防禦用 AI 應按運算成本計價",
-      "link": "https://techorange.com/2026/12/22/nadella-warns-against-permanent-ai-tax/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "微軟（Microsoft）執行長暨董事長納德拉（Satya Nadella）警告，人工智慧（AI）揭露軟體漏洞的速度已經快過企業修補的速度。他在 12 月 20 日（週日）於社群平台 X 發文指出，若前沿 AI 實驗室（frontier labs）每推出更強大的模型，企業就必須花更多錢才能維持原有的安全程度，等同對全世界課徵一筆「永久稅」（permanent tax）。 對企…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-22T00:00:00+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/952e1903f5509d07-720x450.jpg"
-    },
-    {
-      "title": "從美國商務部長的國會證詞，說明台灣應做好出口管制的迫切性",
-      "link": "https://finance.technews.tw/2026/12/22/us-commerce-secretary-testimony-taiwan-export-controls-urgency/",
-      "summary": "美國輝達與新加坡商 Megaspeed 交易涉及受美國管制晶片可能違規轉運並藉第三地進入中國案件爆發後，美國商 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-21T23:50:20+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/02/03182927/shutterstock_2185656459-300x182.jpg"
-    },
-    {
-      "title": "AI 惡意程式再進化，跨國團隊揭去中心化蠕蟲 Akvan：無中控伺服器、30 秒感染量翻十倍",
-      "link": "https://infosecu.technews.tw/2026/12/22/ai-worm-crisis-akvan/",
-      "summary": "國際研究團隊近日公布一項針對物聯網（IoT）資安的實驗成果，展示名為「Akvan」的去中心化 AI 蠕蟲，如何 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-21T23:40:52+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/17131537/Akvan-An-AI-Worm-with-no-Off-Switch-and-No-Clear-Way-to-Find-One-300x154.jpg"
-    },
-    {
-      "title": "Wi-Fi＋AI 讓「穿牆透視」成真！從搜救行動到醫學影像皆受惠",
-      "link": "https://technews.tw/2026/12/22/the-tech-that-can-see-through-walls/",
-      "summary": "在風暴、洪水、山崩及地震等自然災害發生後，常有倖存者受困於瓦礫堆中，例如 2026 年尼泊爾因冰川崩塌造成的山 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-21T23:30:31+00:00",
-      "image": ""
-    },
-    {
-      "title": "華碩證實將推出人形機器人！施崇棠定調「實體AI」是下一波關鍵，已成立機器人事業群",
-      "link": "https://www.techbang.com/posts/135971-asus-humanoid-robots-physical-ai",
-      "summary": "華碩董事長施崇棠指出物理AI是科技業下一波關鍵，並正式成立事業群研發人形機器人。華碩將運用物理AI技術推動機器人通用化，讓具備高度競爭力的人形機器人取代重複性人力，展現從PC本業跨足未...根據《經濟日報》報導，華碩董事長施崇棠表態，儘管當前全球個人電腦（PC）市場正面臨下行調整週期，但華碩仍將堅持 …",
-      "source": "Flipboard 科技專區",
-      "published": "2026-12-21T23:30:00+00:00",
-      "image": "https://cdn0.techbang.com/system/excerpt_images/135971/original/18aa983e8f8ffe1f9b09712d32d03737.jpg?1797841052"
-    },
-    {
-      "title": "UCLA 研發室溫類雷射二硫化鉬薄膜，低成本大面積製造助攻光子運算晶片",
-      "link": "https://technews.tw/2026/12/22/tiny-lasers-could-make-future-computers-faster-and-more-energy-efficient/",
-      "summary": "美國加州大學洛杉磯分校（UCLA）以堆疊僅數個原子厚材料的新方法製成薄膜，室溫觀察到連續的類雷射發光，可望成為 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-21T23:20:00+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/18110450/Lasing-Through-a-MoS%E2%82%82-Heterostructure-300x194.jpg"
-    },
-    {
-      "title": "Excel 變遊戲機，瑪利歐賽車等 24 款遊戲搬進試算表",
-      "link": "https://technews.tw/2026/12/22/developer-brings-mario-kart-into-a-spreadsheet/",
-      "summary": "Excel 平日用來計算、統計和整理資料，但在開發者「Just a Spreadsheet」手上，試算表也可以 […]",
-      "source": "TechNews 科技新報",
-      "published": "2026-12-21T23:10:56+00:00",
-      "image": "https://img.technews.tw/wp-content/uploads/2026/12/21120633/Mario-Kart_Just-a-Spreadsheet-300x162.jpg"
-    },
-    {
-      "title": "從 AI 試妝到社群回覆率翻倍，e.l.f. Beauty 如何拓展美妝品牌的顧客接觸管道？",
-      "link": "https://techorange.com/2026/12/22/e-l-f-beauty-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "美國平價美妝品牌 e.l.f. Beauty 近期透過兩項 AI 應用，分別切入消費者的虛擬試妝體驗與社群互動。一方面，品牌與 AI 穿搭平台 Alta 展開為期一年的獨家合作，讓彩妝產品融入虛擬造型與購物流程；另一方面，則開發內部 AI 工具 E.l.fluencer，協助社群團隊處理大量消費者留言，將社群回覆率提升至 80% 以上。 AI 代理替顧客比價選品，零售品牌要怎…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-21T22:00:00+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/de3236ace984d816-720x480.jpg"
-    },
-    {
-      "title": "【科技早餐】12 家 AI 供應鏈台廠營收增 51%，自由現金流卻負 9,869 億元",
-      "link": "https://techorange.com/2026/12/22/ai-supply-chain-cash-flow/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "summary": "【科技早餐】今天精選 6 則國內外重要科技新聞。 ＊12 家 AI 供應鏈台廠營收增 51%，自由現金流卻負 9,869 億元 中央銀行 12 月 17 日公布報告指出，鴻海（Hon Hai）、廣達（Quanta）、聯發科（MediaTek）等 12 家 AI 伺服器組裝及客製化晶片（ASIC）設計業者，今年前三季合計營收年增 51%，營業利益成長 54.7%。然而，營業活動…",
-      "source": "TechOrange 科技報橘",
-      "published": "2026-12-21T21:30:00+00:00",
-      "image": "https://techorange.com/app/uploads/2026/12/52ca4bea571af5d7-720x405.jpg"
-    },
-    {
-      "title": "年末優惠買一送一，入手指尖量測血壓錶，ASUS華碩VivoWatch 6 Aero推薦。",
-      "link": "https://www.cool3c.com/article/254959",
-      "summary": "ASUS華碩VivoWatch 6 Aero智慧健康錶HC-C06是主打輕量化與日常健康追蹤的穿戴式裝置，亮點功能包括全球首款能透過指尖即時量測血壓與心電圖的輕巧設計、配備1.1吋AMOLED觸控螢幕、全機重量僅約27克並內置獨立GPS晶片，同時具備5ATM防塵防水與最高7天電池續航力。 這款智慧健康錶單支官網定價為6290元，本次在PChome推出買一送一雙入組優惠，直接省…",
-      "source": "Cool3c",
-      "published": "2026-12-21T18:17:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/5f8e4940-1aa2-428e-8f79-3794eca83f00.jpg"
-    },
-    {
-      "title": "不到萬元入手TOTO瞬熱免治便座直降8600元，再贈Takagi蓮蓬頭。",
-      "link": "https://www.cool3c.com/article/254958",
-      "summary": "TOTO S2瞬熱式溫水洗淨便座TCF8342TW是TOTO WASHLET系列主打實用機能的瞬熱式入門免治馬桶座，它的亮點功能包括瞬熱式溫水即熱洗淨、5段水勢調整與3段座溫控制、強力自動除臭，以及不易藏汙的無縫便座設計。 這款便座原價18500元，目前於PChome推出9900元優惠價，折扣達8600元，直接將價格壓低至10000元以內，同時加碼贈送日本Takagi蓮蓬頭水…",
-      "source": "Cool3c",
-      "published": "2026-12-21T18:00:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/05154a1b-6a80-408f-9777-f4cd9807dfc2.jpg"
-    },
-    {
-      "title": "連觸控筆都在文藝復興，eiP Pencil X Classic復古造型藏著快捷鍵、雙筆尖，就像小時候削過的木頭鉛筆。",
-      "link": "https://www.cool3c.com/article/253130",
-      "summary": "還記得小時候剛開始學寫字，手上握的那支鉛筆嗎？木頭筆身、削鉛筆機轉個幾圈、一圈剛削過的木紋……長大之後，鉛筆換成鍵盤、手機和平板，連寫字都變成在玻璃螢幕上滑來滑去。 是美好的回憶嗎不確定？只是想告訴你，現在連科技產品都開始「文藝復興」了！eiP Pencil X Classic把那支記憶裡的木頭鉛筆重新做回來，只是這次它寫的不是國文甲乙本作業簿，而是iPad。",
-      "source": "Cool3c",
-      "published": "2026-12-21T16:44:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/10/c54b1976-9c52-4b12-8250-af92a36fc4a0.jpg"
-    },
-    {
-      "title": "LUSH隱藏好物推薦！薄荷漱口粒取代隨身漱口水，免拆包裝環保又方便。",
-      "link": "https://www.cool3c.com/article/254985",
-      "summary": "出遊的時候，因為長時間待在外面，為了隨時保持口腔清爽，尤其是在享受了一堆美食之後，總會想找機會漱個口！以往我都會隨身攜帶小包裝的漱口水，不過使用久了也發現，獨立包裝雖然方便攜帶，每次要用卻得先跟包裝奮鬥一番，有些真的很難撕開，也不太環保。 所以當我知道 LUSH 居然有出薄荷漱口粒時，真的超級心動。把漱口水變成小巧的固態顆粒，不用再拆一包又一包，對於喜歡到處旅行、享受美食的人…",
-      "source": "Cool3c",
-      "published": "2026-12-21T16:04:00+00:00",
-      "image": "https://bucket-image.inkmaginecms.com/version/hd/9dde7c0f-a597-445c-80dd-9a93db8a4006/image/2026/12/8a8bef7d-f518-4606-8cf4-edcd85bd61c1.webp"
     }
   ]
 }
