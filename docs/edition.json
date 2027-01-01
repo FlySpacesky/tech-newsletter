@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-31",
-  "start_date": "2026-12-30",
-  "end_date": "2026-12-31",
+  "date": "2027-01-01",
+  "start_date": "2026-12-31",
+  "end_date": "2027-01-01",
   "source_count": 8,
-  "count": 134,
+  "count": 136,
   "per_source": {
-    "Flipboard": 26,
-    "TechNice": 19,
-    "INSIDE": 8,
+    "Flipboard": 29,
+    "TechNice": 15,
+    "INSIDE": 7,
     "TechNews": 40,
-    "BNext": 14,
-    "TechOrange": 12,
-    "Meet": 5,
+    "BNext": 26,
+    "TechOrange": 7,
+    "Meet": 2,
     "Cool3c": 10
   },
   "warnings": 4
